@@ -1,0 +1,169 @@
+{
+  "candidates": 1429,
+  "processed": 1427,
+  "kept": 1386,
+  "skipped": {
+    "too_small": 1,
+    "unreadable": 1,
+    "variant_copies": 1
+  },
+  "status": {
+    "kept": 1386,
+    "dup": 35,
+    "conflict": 6
+  },
+  "groups": 1262,
+  "largest_groups": [
+    [
+      824,
+      7
+    ],
+    [
+      722,
+      5
+    ],
+    [
+      715,
+      4
+    ],
+    [
+      718,
+      4
+    ],
+    [
+      724,
+      4
+    ]
+  ],
+  "nn_distance_hist": {
+    "0-3": 194,
+    "4-7": 38,
+    "8-11": 14,
+    "12-15": 30,
+    "16-19": 64,
+    "20-23": 75,
+    "24-27": 63,
+    "28-31": 61,
+    "32-35": 66,
+    "36-39": 43,
+    "40-43": 31,
+    "44-47": 25,
+    "48-51": 4,
+    "52-55": 2,
+    "56-59": 2,
+    "64+": 715
+  },
+  "per_class": {
+    "(unsupported)": {
+      "unsupported:ds_chili_bd": 8,
+      "unsupported:ds_chili_krishna": 16,
+      "unsupported:ds_chilli_bd_8814": 16,
+      "unsupported:ds_local_unsupported": 15,
+      "unsupported:ds_plantvillage": 16,
+      "unsupported:ds_rice_bd5": 16,
+      "unsupported:ds_rice_sethy": 8
+    },
+    "chilli_anthracnose": {
+      "train:ds_chili_bd": 44
+    },
+    "chilli_bacterial_spot": {
+      "train:ds_chili_krishna": 21,
+      "train:ds_chilli_bd_8814": 22
+    },
+    "chilli_healthy": {
+      "train:ds_chili_bd": 22,
+      "train:ds_chili_krishna": 22,
+      "train:ds_chilli_bd_8814": 21
+    },
+    "chilli_leaf_curl": {
+      "train:ds_chili_bd": 22,
+      "train:ds_chili_krishna": 21,
+      "train:ds_chilli_bd_8814": 22
+    },
+    "maize_common_rust": {
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 22,
+      "train:ds_plantvillage": 41
+    },
+    "maize_gray_leaf_spot": {
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 22,
+      "train:ds_plantvillage": 41
+    },
+    "maize_healthy": {
+      "train:ds_plantvillage": 41
+    },
+    "maize_northern_leaf_blight": {
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 21,
+      "train:ds_plantvillage": 42
+    },
+    "potato_early_blight": {
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 22,
+      "train:ds_plantvillage": 42
+    },
+    "potato_healthy": {
+      "train:ds_plantvillage": 40
+    },
+    "potato_late_blight": {
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 22,
+      "train:ds_plantvillage": 41
+    },
+    "rice_bacterial_leaf_blight": {
+      "train:ds_rice_sethy": 22,
+      "train:ds_rice_uci": 22,
+      "train:ds_riceleafbd": 21
+    },
+    "rice_blast": {
+      "train:ds_rice_bd5": 22,
+      "train:ds_rice_sethy": 21
+    },
+    "rice_brown_spot": {
+      "train:ds_rice_sethy": 22,
+      "train:ds_rice_uci": 22,
+      "train:ds_riceleafbd": 21
+    },
+    "rice_healthy": {
+      "train:ds_rice_bd5": 21,
+      "train:ds_riceleafbd": 22
+    },
+    "tomato_bacterial_spot": {
+      "field:ds_local_field": 3,
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 22,
+      "train:ds_plantvillage": 43
+    },
+    "tomato_early_blight": {
+      "field:ds_local_field": 3,
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 22,
+      "train:ds_plantvillage": 43
+    },
+    "tomato_healthy": {
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 21,
+      "train:ds_plantvillage": 39
+    },
+    "tomato_late_blight": {
+      "field:ds_local_field": 3,
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 22,
+      "train:ds_plantvillage": 43
+    },
+    "tomato_leaf_mold": {
+      "field:ds_local_field": 3,
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 21,
+      "train:ds_plantvillage": 42
+    },
+    "tomato_yellow_leaf_curl": {
+      "field:ds_plantdoc": 6,
+      "train:ds_plantdoc": 22,
+      "train:ds_plantvillage": 43
+    }
+  },
+  "missing_classes": [],
+  "unmatched_folders": {}
+}

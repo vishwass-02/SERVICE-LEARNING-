@@ -1,0 +1,960 @@
+{
+  "_meta": {
+    "version": "0.1.0",
+    "last_reviewed": "2026-11-24",
+    "verification_levels": {
+      "source_cited": "Every field is taken from a cited extension/government source. Still needs a plant pathologist's sign-off before production.",
+      "partially_cited": "Some fields come from general plant-pathology literature without a cited Indian source yet. Fill the gap before V1 release.",
+      "expert_verified": "Reviewed and signed off by a named plant pathologist (fill reviewed_by)."
+    },
+    "rule_hints_note": "rule_hints are starting points for the Phase 8 rule-based risk engine, not validated thresholds. Values marked from_source=false come from general literature and must be checked.",
+    "severity_note": "severity_bands = null means no disease-specific, validated cut-offs exist yet; the app then shows the generic PROVISIONAL bands from knowledge_base/severity.json, clearly labelled as provisional."
+  },
+  "diseases": [
+    {
+      "id": "tomato_early_blight",
+      "crop_id": "tomato",
+      "is_healthy": false,
+      "names": {
+        "en": "Early blight",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Alternaria solani",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "leaf",
+        "stem",
+        "fruit"
+      ],
+      "symptoms": [
+        "Brown spots with concentric rings (bull's-eye pattern) and a yellow margin, usually on older leaves first",
+        "Fruit infected through the calyx or stem end, with brown concentric rings"
+      ],
+      "favourable_conditions": [
+        "Warm weather (around 25–30 °C) with intermittent rain or heavy dew",
+        "Poorly nourished, stressed plants"
+      ],
+      "rule_hints": {
+        "temp_c_min": 24,
+        "temp_c_max": 30,
+        "rh_pct_min": 80,
+        "needs_leaf_wetness": true,
+        "from_source": true
+      },
+      "spread": [
+        "Infected crop debris",
+        "Wind and rain-splashed spores",
+        "Infected seed"
+      ],
+      "lookalikes": [
+        "tomato_target_spot (not in V1)",
+        "tomato_septoria_leaf_spot (not in V1)"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_tomato_early_blight",
+          "tnau_tomato_organic",
+          "tnau_potato_early_blight"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "tomato_late_blight",
+      "crop_id": "tomato",
+      "is_healthy": false,
+      "names": {
+        "en": "Late blight",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Phytophthora infestans",
+        "type": "oomycete"
+      },
+      "affected_parts": [
+        "leaf",
+        "stem",
+        "fruit"
+      ],
+      "symptoms": [
+        "Water-soaked dark lesions on leaves and stems that expand rapidly until the whole leaf dies",
+        "White fungal-like growth (sporulation) on leaves, especially the underside in humid weather"
+      ],
+      "favourable_conditions": [
+        "Cool, wet weather; ICAR-IIHR describes spread in wet, humid conditions around 15–18 °C",
+        "Cool, humid, cloudy weather; infection and disease development between about 7.2 and 26.7 °C, spore germination 10–20 °C",
+        "Sporulation needs moisture-saturated air; spores die below about 75% RH"
+      ],
+      "rule_hints": {
+        "temp_c_min": 7.2,
+        "temp_c_max": 26.6,
+        "rh_pct_min": 85,
+        "needs_leaf_wetness": true,
+        "from_source": true,
+        "notes": "Same pathogen as potato late blight; JHULSACAST-style hourly rule is a reasonable start but is calibrated for potato."
+      },
+      "spread": [
+        "Wind-borne sporangia over long distances",
+        "Infected potato tubers and volunteer plants nearby"
+      ],
+      "lookalikes": [
+        "tomato_early_blight"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "icar_cpri_late_blight",
+          "icar_iihr_tomato_late_blight",
+          "tnau_tomato_late_blight",
+          "tnau_tomato_organic"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "tomato_bacterial_spot",
+      "crop_id": "tomato",
+      "is_healthy": false,
+      "names": {
+        "en": "Bacterial spot",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Xanthomonas axonopodis pv. vesicatoria (X. vesicatoria / euvesicatoria / perforans complex)",
+        "type": "bacterium"
+      },
+      "affected_parts": [
+        "leaf",
+        "stem",
+        "fruit"
+      ],
+      "symptoms": [
+        "Small, brown, water-soaked, round leaf spots with a yellow halo; older leaves drop",
+        "Small water-soaked spots on green fruit that turn light brown, sunken and scabby"
+      ],
+      "favourable_conditions": [
+        "Humid weather with frequent splashing rain",
+        "High humidity or persistent dew"
+      ],
+      "rule_hints": {
+        "temp_c_min": 24,
+        "temp_c_max": 30,
+        "rh_pct_min": 85,
+        "needs_leaf_wetness": true,
+        "from_source": false
+      },
+      "spread": [
+        "Survives in infected plant debris",
+        "Primary spread through infected debris and seed",
+        "Secondary spread by rain splash"
+      ],
+      "lookalikes": [
+        "tomato_early_blight (early stage)"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_chilli_bacterial_spot",
+          "tnau_tomato_bacterial_spot"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "tomato_leaf_mold",
+      "crop_id": "tomato",
+      "is_healthy": false,
+      "names": {
+        "en": "Leaf mold",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Passalora fulva (syn. Cladosporium fulvum, Fulvia fulva)",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "leaf"
+      ],
+      "symptoms": [
+        "Pale green to yellow patches on the upper leaf surface, lower leaves first",
+        "Olive-green to greyish-brown velvety mould on the matching underside",
+        "Badly affected leaves turn brown and shrivel"
+      ],
+      "favourable_conditions": [
+        "Very humid, cool conditions with poor air circulation — mainly a protected-cultivation (polyhouse) disease, rarely serious outdoors"
+      ],
+      "rule_hints": {
+        "temp_c_min": 20,
+        "temp_c_max": 25,
+        "rh_pct_min": 85,
+        "needs_leaf_wetness": false,
+        "from_source": false
+      },
+      "spread": [
+        "Air-borne spores",
+        "Spores surviving on structures and debris"
+      ],
+      "lookalikes": [],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "rhs_tomato_leaf_mould",
+          "uky_tomato_leaf_mold"
+        ],
+        "gaps": [
+          "Sources are UK/US extension services; an Indian (IIHR/TNAU) source would be preferable"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "tomato_yellow_leaf_curl",
+      "crop_id": "tomato",
+      "is_healthy": false,
+      "names": {
+        "en": "Leaf curl / Yellow leaf curl virus",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Begomoviruses (Tomato leaf curl viruses incl. TYLCV)",
+        "type": "virus",
+        "vector": "Whitefly (Bemisia tabaci)"
+      },
+      "affected_parts": [
+        "leaf",
+        "whole_plant"
+      ],
+      "symptoms": [
+        "Upward curling and cupping of leaves, yellowing of leaf margins",
+        "Stunted plants with reduced flowering and fruit set"
+      ],
+      "favourable_conditions": [
+        "Warm, dry periods that favour whitefly build-up",
+        "Nearby infected crops or weeds"
+      ],
+      "rule_hints": {
+        "temp_c_min": 25,
+        "temp_c_max": 35,
+        "rh_pct_min": null,
+        "needs_leaf_wetness": false,
+        "from_source": false,
+        "notes": "Risk driven by whitefly population, not leaf wetness. Weather-only risk is weak; prefer vector monitoring."
+      },
+      "spread": [
+        "Whitefly vector — not spread by touch or rain"
+      ],
+      "lookalikes": [
+        "Nutrient deficiency",
+        "Herbicide injury",
+        "Mite damage"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "dfid_tolcv_india",
+          "tnau_tomato_leaf_curl",
+          "worldveg_whitefly_guide"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "tomato_healthy",
+      "crop_id": "tomato",
+      "is_healthy": true,
+      "names": {
+        "en": "Healthy",
+        "kn": null,
+        "hi": null
+      },
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [],
+        "reviewed_at": null,
+        "review_log": []
+      }
+    },
+    {
+      "id": "potato_early_blight",
+      "crop_id": "potato",
+      "is_healthy": false,
+      "names": {
+        "en": "Early blight",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Alternaria solani",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "leaf",
+        "tuber"
+      ],
+      "symptoms": [
+        "Brown-black angular to oval spots with concentric rings",
+        "Spots coalesce and spread across the leaf"
+      ],
+      "favourable_conditions": [
+        "Dry warm weather with intermittent rain",
+        "Temperature 25–30 °C",
+        "Poorly manured crop / low vigour"
+      ],
+      "rule_hints": {
+        "temp_c_min": 25,
+        "temp_c_max": 30,
+        "rh_pct_min": 75,
+        "needs_leaf_wetness": true,
+        "from_source": true
+      },
+      "spread": [
+        "Spores on debris and overwintered mycelium; secondary spread is the main driver"
+      ],
+      "lookalikes": [
+        "potato_late_blight (early stage)"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_potato_early_blight"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "potato_late_blight",
+      "crop_id": "potato",
+      "is_healthy": false,
+      "names": {
+        "en": "Late blight",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Phytophthora infestans",
+        "type": "oomycete"
+      },
+      "affected_parts": [
+        "leaf",
+        "stem",
+        "tuber"
+      ],
+      "symptoms": [
+        "Water-soaked spots that grow and turn purple-brown, then black",
+        "White growth on the leaf underside",
+        "Rusty brown rot in tubers"
+      ],
+      "favourable_conditions": [
+        "Cool, humid, cloudy weather; infection and disease development between about 7.2 and 26.7 °C, spore germination 10–20 °C",
+        "Sporulation needs moisture-saturated air; spores die below about 75% RH",
+        "ICAR-CPRI JHULSACAST (Punjab calibration): 7-day moving sum of RH > 85% for ≥ 90 h with temperature 7.2–26.6 °C for ≥ 115 h predicts late blight within 10 days"
+      ],
+      "rule_hints": {
+        "temp_c_min": 7.2,
+        "temp_c_max": 26.6,
+        "rh_pct_min": 85,
+        "needs_leaf_wetness": true,
+        "from_source": true,
+        "notes": "Use hourly data: JHULSACAST counts hours over a 7-day moving window (≥90 h RH>85%, ≥115 h at 7.2–26.6 °C)."
+      },
+      "spread": [
+        "Infected seed tubers and infected soil (primary)",
+        "Wind-borne sporangia (secondary)"
+      ],
+      "lookalikes": [
+        "potato_early_blight"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "icar_cpri_late_blight",
+          "icar_jhulsacast_punjab",
+          "tnau_potato_horticulture",
+          "tnau_potato_late_blight"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "potato_healthy",
+      "crop_id": "potato",
+      "is_healthy": true,
+      "names": {
+        "en": "Healthy",
+        "kn": null,
+        "hi": null
+      },
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [],
+        "reviewed_at": null,
+        "review_log": []
+      }
+    },
+    {
+      "id": "rice_blast",
+      "crop_id": "rice",
+      "is_healthy": false,
+      "names": {
+        "en": "Blast",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Magnaporthe oryzae (syn. Pyricularia oryzae, P. grisea)",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "leaf",
+        "node",
+        "neck",
+        "panicle"
+      ],
+      "symptoms": [
+        "Spindle (eye) shaped spots with grey centre and dark brown margin, sometimes with a yellow halo",
+        "Spots merge and large areas of leaf dry up; severe fields look burnt",
+        "Neck and nodal blast: blackened nodes or neck that break"
+      ],
+      "favourable_conditions": [
+        "Low night temperature (about 15–20 °C)",
+        "High humidity and leaf wetness",
+        "Excess nitrogen",
+        "Collateral weed hosts"
+      ],
+      "rule_hints": {
+        "temp_c_min": 15,
+        "temp_c_max": 26,
+        "rh_pct_min": 90,
+        "needs_leaf_wetness": true,
+        "from_source": true,
+        "notes": "Use night-time minimum temperature, not daily mean."
+      },
+      "spread": [
+        "Air-borne conidia",
+        "Infected seed and straw"
+      ],
+      "lookalikes": [
+        "rice_brown_spot"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_rice_blast",
+          "tnau_rice_diseases",
+          "tnau_disease_mgmt_chapter"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "rice_bacterial_leaf_blight",
+      "crop_id": "rice",
+      "is_healthy": false,
+      "names": {
+        "en": "Bacterial leaf blight",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Xanthomonas oryzae pv. oryzae",
+        "type": "bacterium"
+      },
+      "affected_parts": [
+        "leaf",
+        "whole_plant"
+      ],
+      "symptoms": [
+        "Lesions starting at leaf tips/margins and running along the length of the leaf, turning yellow to straw-coloured",
+        "Kresek (seedling wilt) — death of young plants 1–2 weeks after transplanting"
+      ],
+      "favourable_conditions": [
+        "Heavy rain, heavy dew, flooding or deep irrigation water",
+        "Strong wind",
+        "Temperature 25–30 °C",
+        "Excess nitrogen"
+      ],
+      "rule_hints": {
+        "temp_c_min": 25,
+        "temp_c_max": 30,
+        "rh_pct_min": 80,
+        "needs_leaf_wetness": true,
+        "from_source": true,
+        "notes": "Rainfall + wind events are strong triggers (wounding)."
+      },
+      "spread": [
+        "Irrigation water",
+        "Rain splash and wind",
+        "Infected stubble"
+      ],
+      "lookalikes": [
+        "Nutrient deficiency (yellowing)",
+        "Bacterial leaf streak (not in V1)"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_rice_diseases",
+          "tnau_disease_mgmt_chapter",
+          "tnau_psr_nov_2023"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "rice_brown_spot",
+      "crop_id": "rice",
+      "is_healthy": false,
+      "names": {
+        "en": "Brown spot",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Bipolaris oryzae (syn. Helminthosporium oryzae, Drechslera oryzae)",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "leaf",
+        "grain"
+      ],
+      "symptoms": [
+        "Brown round to oval spots on leaves (sesame-seed like), often with a grey centre",
+        "Discoloured grains"
+      ],
+      "favourable_conditions": [
+        "High humidity",
+        "Temperature 25–30 °C",
+        "Nutrient-poor soils",
+        "Wounds from leaf folder, plant hopper or mites"
+      ],
+      "rule_hints": {
+        "temp_c_min": 25,
+        "temp_c_max": 30,
+        "rh_pct_min": 85,
+        "needs_leaf_wetness": true,
+        "from_source": true
+      },
+      "spread": [
+        "Infected seed",
+        "Air-borne conidia"
+      ],
+      "lookalikes": [
+        "rice_blast (early lesions)",
+        "Narrow brown spot — different pathogen, NOT this class"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_disease_mgmt_chapter",
+          "tnau_rice_organic"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "rice_healthy",
+      "crop_id": "rice",
+      "is_healthy": true,
+      "names": {
+        "en": "Healthy",
+        "kn": null,
+        "hi": null
+      },
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [],
+        "reviewed_at": null,
+        "review_log": []
+      }
+    },
+    {
+      "id": "maize_common_rust",
+      "crop_id": "maize",
+      "is_healthy": false,
+      "names": {
+        "en": "Common rust",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Puccinia sorghi",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "leaf",
+        "sheath"
+      ],
+      "symptoms": [
+        "Minute flecks on both leaf surfaces developing into cinnamon-brown powdery pustules",
+        "Pustules turn brownish-black as the crop matures"
+      ],
+      "favourable_conditions": [
+        "Cool to warm moist weather (about 15–25 °C)"
+      ],
+      "rule_hints": {
+        "temp_c_min": 15,
+        "temp_c_max": 25,
+        "rh_pct_min": 90,
+        "needs_leaf_wetness": true,
+        "from_source": true
+      },
+      "spread": [
+        "Wind-borne urediniospores (secondary)",
+        "Alternate hosts (primary)"
+      ],
+      "lookalikes": [
+        "Southern rust (not in V1)"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_maize_rust",
+          "icar_iimr_state_recommendations"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "maize_northern_leaf_blight",
+      "crop_id": "maize",
+      "is_healthy": false,
+      "names": {
+        "en": "Northern (Turcicum) leaf blight",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Exserohilum turcicum",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "leaf"
+      ],
+      "symptoms": [
+        "Long cigar-shaped grey-green to tan lesions, 1–6 inches, first on lower leaves",
+        "Lesions run parallel to leaf margins and merge; leaves become brittle and look frost-killed"
+      ],
+      "favourable_conditions": [
+        "Wet, humid, cool weather"
+      ],
+      "rule_hints": {
+        "temp_c_min": 18,
+        "temp_c_max": 27,
+        "rh_pct_min": 90,
+        "needs_leaf_wetness": true,
+        "from_source": false,
+        "notes": "Source says 'wet humid cool'; numeric range is from general literature."
+      },
+      "spread": [
+        "Infected crop residue",
+        "Wind-borne conidia"
+      ],
+      "lookalikes": [
+        "Maydis leaf blight (not in V1)",
+        "maize_gray_leaf_spot"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_maize_leaf_blight",
+          "icar_iimr_state_recommendations"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "maize_gray_leaf_spot",
+      "crop_id": "maize",
+      "is_healthy": false,
+      "names": {
+        "en": "Gray leaf spot",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Cercospora zeae-maydis",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "leaf"
+      ],
+      "symptoms": [
+        "Rectangular grey to tan lesions bounded by leaf veins, running parallel to them"
+      ],
+      "favourable_conditions": [
+        "Warm, humid weather with long dew periods; minimum tillage with residue on the surface"
+      ],
+      "rule_hints": {
+        "temp_c_min": 22,
+        "temp_c_max": 30,
+        "rh_pct_min": 90,
+        "needs_leaf_wetness": true,
+        "from_source": false
+      },
+      "spread": [
+        "Infected residue",
+        "Wind and rain splash"
+      ],
+      "lookalikes": [
+        "maize_northern_leaf_blight"
+      ],
+      "verification": {
+        "status": "partially_cited",
+        "reviewed_by": null,
+        "sources": [
+          "frontiers_maize_foliar_2024"
+        ],
+        "gaps": [
+          "No Indian extension source found (ICAR-IIMR's disease page does not cover grey leaf spot); current source is an international peer-reviewed review"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "maize_healthy",
+      "crop_id": "maize",
+      "is_healthy": true,
+      "names": {
+        "en": "Healthy",
+        "kn": null,
+        "hi": null
+      },
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [],
+        "reviewed_at": null,
+        "review_log": []
+      }
+    },
+    {
+      "id": "chilli_anthracnose",
+      "crop_id": "chilli",
+      "is_healthy": false,
+      "names": {
+        "en": "Anthracnose (fruit rot / die-back)",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Colletotrichum capsici and other Colletotrichum spp.",
+        "type": "fungus"
+      },
+      "affected_parts": [
+        "fruit",
+        "twig",
+        "leaf"
+      ],
+      "symptoms": [
+        "Small black circular spots on ripening fruit that enlarge and sink",
+        "Badly affected fruit turn straw-coloured or pale white and lose pungency",
+        "Die-back of twigs from the tip"
+      ],
+      "favourable_conditions": [
+        "Around 28 °C with ~95% relative humidity",
+        "High humidity when rain occurs after fruits start to ripen"
+      ],
+      "rule_hints": {
+        "temp_c_min": 25,
+        "temp_c_max": 31,
+        "rh_pct_min": 95,
+        "needs_leaf_wetness": true,
+        "from_source": true
+      },
+      "spread": [
+        "Seed-borne",
+        "Air-borne conidia and rain"
+      ],
+      "lookalikes": [
+        "Sun scald on fruit"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_chilli_anthracnose"
+        ],
+        "gaps": [
+          "Symptoms are mostly on ripening fruit; leaf images alone may be insufficient — see dataset plan"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "chilli_leaf_curl",
+      "crop_id": "chilli",
+      "is_healthy": false,
+      "names": {
+        "en": "Leaf curl",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Chilli leaf curl begomoviruses (ChiLCV complex)",
+        "type": "virus",
+        "vector": "Whitefly (Bemisia tabaci); thrips and mites cause similar curling"
+      },
+      "affected_parts": [
+        "leaf",
+        "whole_plant"
+      ],
+      "symptoms": [
+        "Upward/downward curling, puckering and reduced size of leaves",
+        "Stunted, bushy plants with few fruits"
+      ],
+      "favourable_conditions": [
+        "Warm, dry weather favouring whitefly"
+      ],
+      "rule_hints": {
+        "temp_c_min": 25,
+        "temp_c_max": 35,
+        "rh_pct_min": null,
+        "needs_leaf_wetness": false,
+        "from_source": false,
+        "notes": "Vector-driven; weather-only risk is weak."
+      },
+      "spread": [
+        "Whitefly vector"
+      ],
+      "lookalikes": [
+        "Thrips damage — leaves crinkle and curl upwards (TNAU)",
+        "Mite damage (downward curl)",
+        "Nutrient deficiency"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "frontiers_chili_leaf_curl_2022",
+          "tnau_chilli_pests",
+          "worldveg_whitefly_guide"
+        ],
+        "gaps": [
+          "Distinguishing virus curl from thrips/mite curl needs a field check; the model cannot tell them apart reliably"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "chilli_bacterial_spot",
+      "crop_id": "chilli",
+      "is_healthy": false,
+      "names": {
+        "en": "Bacterial leaf spot",
+        "kn": null,
+        "hi": null
+      },
+      "pathogen": {
+        "scientific_name": "Xanthomonas campestris pv. vesicatoria",
+        "type": "bacterium"
+      },
+      "affected_parts": [
+        "leaf",
+        "stem",
+        "fruit"
+      ],
+      "symptoms": [
+        "Spots coalesce into irregular lesions; badly affected leaves turn chlorotic and fall",
+        "Cankers on stems, wilting of branches",
+        "Raised water-soaked fruit spots with a pale-yellow border, later brown and sunken"
+      ],
+      "favourable_conditions": [
+        "Warm, wet weather and rain splash"
+      ],
+      "rule_hints": {
+        "temp_c_min": 24,
+        "temp_c_max": 30,
+        "rh_pct_min": 85,
+        "needs_leaf_wetness": true,
+        "from_source": false
+      },
+      "spread": [
+        "Infected seed",
+        "Rain splash"
+      ],
+      "lookalikes": [
+        "Cercospora leaf spot (frog-eye) — present in chilli datasets, not in V1"
+      ],
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [
+          "tnau_chilli_bacterial_spot"
+        ],
+        "reviewed_at": null,
+        "review_log": []
+      },
+      "severity_bands": null
+    },
+    {
+      "id": "chilli_healthy",
+      "crop_id": "chilli",
+      "is_healthy": true,
+      "names": {
+        "en": "Healthy",
+        "kn": null,
+        "hi": null
+      },
+      "verification": {
+        "status": "source_cited",
+        "reviewed_by": null,
+        "sources": [],
+        "reviewed_at": null,
+        "review_log": []
+      }
+    }
+  ]
+}

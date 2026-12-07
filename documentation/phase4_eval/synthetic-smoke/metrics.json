@@ -1,0 +1,581 @@
+{
+  "run": "/tmp/run_synth",
+  "arch": "mnv3s",
+  "img": 112,
+  "weights": "none",
+  "class_map_hash": "66df80101da0ac2b",
+  "temperature": 1.3633,
+  "confidence_threshold": 0.8,
+  "threshold_note": "Lowest threshold with \u226595% selective accuracy on val.",
+  "ece_val_before": 0.0527,
+  "ece_val_after": 0.0376,
+  "val": {
+    "n": 191,
+    "accuracy": 0.9267015706806283,
+    "macro_f1": 0.9253899539613826,
+    "per_class": {
+      "tomato_bacterial_spot": {
+        "precision": 0.8333,
+        "recall": 0.8333,
+        "f1-score": 0.8333,
+        "support": 12.0
+      },
+      "tomato_early_blight": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8889,
+        "support": 10.0
+      },
+      "tomato_late_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "tomato_leaf_mold": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "tomato_yellow_leaf_curl": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "tomato_healthy": {
+        "precision": 0.8182,
+        "recall": 1.0,
+        "f1-score": 0.9,
+        "support": 9.0
+      },
+      "potato_early_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "potato_late_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "potato_healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "rice_blast": {
+        "precision": 0.4667,
+        "recall": 1.0,
+        "f1-score": 0.6364,
+        "support": 7.0
+      },
+      "rice_bacterial_leaf_blight": {
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1-score": 0.2857,
+        "support": 10.0
+      },
+      "rice_brown_spot": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8889,
+        "support": 10.0
+      },
+      "rice_healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "maize_common_rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "maize_gray_leaf_spot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "maize_northern_leaf_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "maize_healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "chilli_anthracnose": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "chilli_bacterial_spot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "chilli_leaf_curl": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "chilli_healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "macro avg": {
+        "precision": 0.9342,
+        "recall": 0.9349,
+        "f1-score": 0.9254,
+        "support": 191.0
+      },
+      "weighted avg": {
+        "precision": 0.9352,
+        "recall": 0.9267,
+        "f1-score": 0.9225,
+        "support": 191.0
+      }
+    }
+  },
+  "test_controlled": {
+    "n": 188,
+    "accuracy": 0.9574468085106383,
+    "macro_f1": 0.9569678748692458,
+    "per_class": {
+      "tomato_bacterial_spot": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1-score": 0.9412,
+        "support": 9.0
+      },
+      "tomato_early_blight": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1-score": 0.9412,
+        "support": 9.0
+      },
+      "tomato_late_blight": {
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1-score": 0.9524,
+        "support": 10.0
+      },
+      "tomato_leaf_mold": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "tomato_yellow_leaf_curl": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "tomato_healthy": {
+        "precision": 0.9091,
+        "recall": 1.0,
+        "f1-score": 0.9524,
+        "support": 10.0
+      },
+      "potato_early_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "potato_late_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "potato_healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "rice_blast": {
+        "precision": 0.5833,
+        "recall": 1.0,
+        "f1-score": 0.7368,
+        "support": 7.0
+      },
+      "rice_bacterial_leaf_blight": {
+        "precision": 0.8333,
+        "recall": 0.5,
+        "f1-score": 0.625,
+        "support": 10.0
+      },
+      "rice_brown_spot": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1-score": 0.9474,
+        "support": 10.0
+      },
+      "rice_healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "maize_common_rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "maize_gray_leaf_spot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "maize_northern_leaf_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 9.0
+      },
+      "maize_healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "chilli_anthracnose": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "chilli_bacterial_spot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "chilli_leaf_curl": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "chilli_healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "macro avg": {
+        "precision": 0.9636,
+        "recall": 0.9608,
+        "f1-score": 0.957,
+        "support": 188.0
+      },
+      "weighted avg": {
+        "precision": 0.9659,
+        "recall": 0.9574,
+        "f1-score": 0.9568,
+        "support": 188.0
+      }
+    }
+  },
+  "test_field": {
+    "n": 78,
+    "accuracy": 0.9487179487179487,
+    "macro_f1": 0.9550059417706476,
+    "per_class": {
+      "tomato_bacterial_spot": {
+        "precision": 0.8889,
+        "recall": 0.8889,
+        "f1-score": 0.8889,
+        "support": 9.0
+      },
+      "tomato_early_blight": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1-score": 0.9412,
+        "support": 9.0
+      },
+      "tomato_late_blight": {
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1-score": 0.875,
+        "support": 9.0
+      },
+      "tomato_leaf_mold": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 9.0
+      },
+      "tomato_yellow_leaf_curl": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "tomato_healthy": {
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 6.0
+      },
+      "potato_early_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "potato_late_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "maize_common_rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "maize_gray_leaf_spot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "maize_northern_leaf_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "macro avg": {
+        "precision": 0.9596,
+        "recall": 0.9596,
+        "f1-score": 0.955,
+        "support": 78.0
+      },
+      "weighted avg": {
+        "precision": 0.9615,
+        "recall": 0.9487,
+        "f1-score": 0.9506,
+        "support": 78.0
+      }
+    }
+  },
+  "unsupported": {
+    "n": 95,
+    "rejected_at_threshold": 0.537712895377129
+  },
+  "per_source_accuracy": {
+    "test:ds_chili_bd": {
+      "acc": 1.0,
+      "n": 15
+    },
+    "test:ds_chili_krishna": {
+      "acc": 1.0,
+      "n": 7
+    },
+    "test:ds_chilli_bd_8814": {
+      "acc": 1.0,
+      "n": 12
+    },
+    "test:ds_plantdoc": {
+      "acc": 1.0,
+      "n": 50
+    },
+    "test:ds_plantvillage": {
+      "acc": 0.9714,
+      "n": 70
+    },
+    "test:ds_rice_bd5": {
+      "acc": 1.0,
+      "n": 8
+    },
+    "test:ds_rice_sethy": {
+      "acc": 0.8,
+      "n": 10
+    },
+    "test:ds_rice_uci": {
+      "acc": 1.0,
+      "n": 6
+    },
+    "test:ds_riceleafbd": {
+      "acc": 0.6,
+      "n": 10
+    },
+    "test_field:ds_local_field": {
+      "acc": 0.9167,
+      "n": 12
+    },
+    "test_field:ds_plantdoc": {
+      "acc": 0.9545,
+      "n": 66
+    }
+  },
+  "threshold_table": [
+    {
+      "threshold": 0.3,
+      "val_coverage": 1.0,
+      "val_selective_acc": 0.9267015706806283,
+      "field_coverage": 1.0,
+      "field_selective_acc": 0.9487179487179487,
+      "unsupported_rejected": 0.0
+    },
+    {
+      "threshold": 0.35,
+      "val_coverage": 1.0,
+      "val_selective_acc": 0.9267015706806283,
+      "field_coverage": 1.0,
+      "field_selective_acc": 0.9487179487179487,
+      "unsupported_rejected": 0.0072992700729927005
+    },
+    {
+      "threshold": 0.4,
+      "val_coverage": 1.0,
+      "val_selective_acc": 0.9267015706806283,
+      "field_coverage": 1.0,
+      "field_selective_acc": 0.9487179487179487,
+      "unsupported_rejected": 0.024330900243309004
+    },
+    {
+      "threshold": 0.45,
+      "val_coverage": 0.9947643979057592,
+      "val_selective_acc": 0.9263157894736842,
+      "field_coverage": 1.0,
+      "field_selective_acc": 0.9487179487179487,
+      "unsupported_rejected": 0.0413625304136253
+    },
+    {
+      "threshold": 0.5,
+      "val_coverage": 0.9895287958115183,
+      "val_selective_acc": 0.9312169312169312,
+      "field_coverage": 1.0,
+      "field_selective_acc": 0.9487179487179487,
+      "unsupported_rejected": 0.072992700729927
+    },
+    {
+      "threshold": 0.55,
+      "val_coverage": 0.9738219895287958,
+      "val_selective_acc": 0.9301075268817204,
+      "field_coverage": 0.9871794871794872,
+      "field_selective_acc": 0.961038961038961,
+      "unsupported_rejected": 0.1386861313868613
+    },
+    {
+      "threshold": 0.6,
+      "val_coverage": 0.9738219895287958,
+      "val_selective_acc": 0.9301075268817204,
+      "field_coverage": 0.9743589743589743,
+      "field_selective_acc": 0.9605263157894737,
+      "unsupported_rejected": 0.21654501216545013
+    },
+    {
+      "threshold": 0.65,
+      "val_coverage": 0.9476439790575916,
+      "val_selective_acc": 0.9281767955801105,
+      "field_coverage": 0.9743589743589743,
+      "field_selective_acc": 0.9605263157894737,
+      "unsupported_rejected": 0.2822384428223844
+    },
+    {
+      "threshold": 0.7,
+      "val_coverage": 0.9214659685863874,
+      "val_selective_acc": 0.9375,
+      "field_coverage": 0.9743589743589743,
+      "field_selective_acc": 0.9605263157894737,
+      "unsupported_rejected": 0.34549878345498786
+    },
+    {
+      "threshold": 0.75,
+      "val_coverage": 0.8848167539267016,
+      "val_selective_acc": 0.9408284023668639,
+      "field_coverage": 0.9230769230769231,
+      "field_selective_acc": 0.9722222222222222,
+      "unsupported_rejected": 0.45498783454987834
+    },
+    {
+      "threshold": 0.8,
+      "val_coverage": 0.8534031413612565,
+      "val_selective_acc": 0.9570552147239264,
+      "field_coverage": 0.8974358974358975,
+      "field_selective_acc": 0.9857142857142858,
+      "unsupported_rejected": 0.537712895377129
+    },
+    {
+      "threshold": 0.85,
+      "val_coverage": 0.8219895287958116,
+      "val_selective_acc": 0.9681528662420382,
+      "field_coverage": 0.8589743589743589,
+      "field_selective_acc": 0.9850746268656716,
+      "unsupported_rejected": 0.6034063260340633
+    },
+    {
+      "threshold": 0.9,
+      "val_coverage": 0.7958115183246073,
+      "val_selective_acc": 0.9671052631578947,
+      "field_coverage": 0.8076923076923077,
+      "field_selective_acc": 0.9841269841269841,
+      "unsupported_rejected": 0.681265206812652
+    },
+    {
+      "threshold": 0.95,
+      "val_coverage": 0.675392670157068,
+      "val_selective_acc": 0.9767441860465116,
+      "field_coverage": 0.6666666666666666,
+      "field_selective_acc": 1.0,
+      "unsupported_rejected": 0.7518248175182481
+    }
+  ],
+  "shortcut_probe": {
+    "n": 25,
+    "top_class": "tomato_late_blight",
+    "top_share": 0.48,
+    "distribution": {
+      "tomato_late_blight": 12,
+      "maize_healthy": 7,
+      "potato_healthy": 6
+    },
+    "flag": false,
+    "note": "Leaf removed, background only. A class winning >50% suggests the model reads the background."
+  },
+  "targets": {
+    "NFR-1 controlled macro-F1 >= 0.90": {
+      "value": 0.9569678748692458,
+      "pass": true
+    },
+    "NFR-2 field macro-F1 (target 0.70)": {
+      "value": 0.9550059417706476,
+      "pass": true
+    },
+    "NFR-3 unsupported rejected >= 0.80": {
+      "value": 0.537712895377129,
+      "pass": false
+    },
+    "NFR-4 ECE <= 0.05": {
+      "value": 0.0376,
+      "pass": true
+    }
+  }
+}

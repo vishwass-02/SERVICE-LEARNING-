@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Colour themes (src/lib/theme.ts). RGB triplets so Tailwind opacity modifiers work. */
+:root, [data-theme="terracotta"] {
+  --brand: 122 46 28; --brand-800: 94 33 19; --brand-50: 248 236 228; --brand-100: 238 216 202; --brand-300: 214 166 140;
+  --accent: 196 86 46; --paper: 251 241 231; --tile: 243 228 216;
+}
+[data-theme="indigo"] {
+  --brand: 46 53 119; --brand-800: 33 39 92; --brand-50: 236 238 250; --brand-100: 214 218 240; --brand-300: 160 168 214;
+  --accent: 79 91 213; --paper: 240 242 251; --tile: 222 232 248;
+}
+[data-theme="teal"] {
+  --brand: 14 77 74; --brand-800: 9 58 56; --brand-50: 228 242 240; --brand-100: 204 229 225; --brand-300: 140 196 189;
+  --accent: 31 138 128; --paper: 237 246 244; --tile: 214 240 240;
+}
+[data-theme="forest"] {
+  --brand: 20 83 45; --brand-800: 15 63 34; --brand-50: 236 245 238; --brand-100: 211 232 216; --brand-300: 134 196 152;
+  --accent: 34 197 94; --paper: 245 247 242; --tile: 219 234 254;
+}
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-paper text-ink antialiased; font-size: 16px; line-height: 1.5; }
+  /* Kannada/Hindi glyphs need a little more line height to stay readable. */
+  html[lang="kn"] body, html[lang="hi"] body { line-height: 1.65; }
+  :focus-visible { @apply outline-none ring-2 ring-leaf ring-offset-2 ring-offset-paper; }
+}
+
+@layer components {
+  .card { @apply bg-white/90 rounded-card border border-forest-100/70 shadow-sm; }
+  .btn { @apply inline-flex items-center justify-center gap-2 min-h-touch px-5 rounded-xl font-semibold transition-colors disabled:opacity-50 disabled:pointer-events-none; }
+  .btn-primary { @apply btn bg-forest text-white active:bg-forest-800; }
+  .btn-secondary { @apply btn bg-forest-50 text-forest border border-forest-100 active:bg-forest-100; }
+  .btn-ghost { @apply btn text-forest active:bg-forest-50; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+  .label { @apply text-sm font-medium text-ink-soft; }
+  .input { @apply w-full min-h-touch rounded-xl border border-forest-100 bg-white px-4 text-base placeholder:text-ink-faint focus:border-leaf focus:outline-none; }
+  .section-title { @apply text-xs font-semibold uppercase tracking-wide text-ink-faint; }
+  .pill-btn { @apply inline-flex items-center justify-center gap-2.5 min-h-[52px] px-5 rounded-2xl text-lg font-bold transition-transform active:scale-[0.98]; }
+}
+
+/* Respect users who turn off motion. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+.pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+.pt-safe { padding-top: env(safe-area-inset-top); }
+
+/* Phase 7: printable report + QR label sheet */
+@media print {
+  @page { size: A4; margin: 12mm; }
+  .no-print { display: none !important; }
+  body { background: #fff !important; }
+  .report { padding: 0 !important; max-width: none !important; }
+  .avoid-break { break-inside: avoid; }
+  .qr-grid { grid-template-columns: repeat(3, 1fr) !important; }
+  .qr-label { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

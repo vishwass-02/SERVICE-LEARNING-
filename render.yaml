@@ -1,0 +1,52 @@
+# Render blueprint for the FastAPI backend. Secrets are set in the Render dashboard (sync: false).
+services:
+  - type: web
+    name: plant-health-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: APP_ENV
+        value: prod
+      - key: STORAGE_BACKEND
+        value: supabase
+      - key: STORAGE_BUCKET
+        value: scans
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: MEDIA_SIGNING_SECRET
+        generateValue: true
+      - key: PUBLIC_BASE_URL
+        sync: false
+      # JSON list: the website's URL plus the mobile app's origins, e.g.
+      # ["https://plant-health.vercel.app","https://localhost","capacitor://localhost"]
+      - key: CORS_ORIGINS
+        sync: false
+
+  # Phase 8: evaluate disease risk for every farm with plants and raise alerts, every 3 hours.
+  # Cron jobs are a paid Render feature; on the free plan, alerts are still raised whenever a farmer opens the app.
+  - type: cron
+    name: plant-health-risk-scan
+    runtime: python
+    rootDir: backend
+    schedule: "17 */3 * * *"
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m app.jobs.risk_scan
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: APP_ENV
+        value: prod
+      - key: DATABASE_URL
+        sync: false

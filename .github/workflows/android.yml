@@ -1,0 +1,87 @@
+# Builds the Android app on GitHub's servers (the APK can't be built in the Claude workspace: Google's Android
+# downloads are blocked there). Push to main, or run it from the Actions tab → "Android app" → Run workflow.
+#
+# Repository settings → Secrets and variables → Actions:
+#   Variables (optional):  API_URL          deployed backend, e.g. https://plant-health-api.onrender.com
+#                                           (empty → the app runs in DEMO mode with simulated results)
+#                          PUBLIC_WEB_URL   deployed website, printed into plant QR labels
+#   Secrets (optional, for a signed release APK + Play Store bundle):
+#                          ANDROID_KEYSTORE_BASE64  base64 of your upload keystore (.jks)
+#                          ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD
+name: Android app
+
+on:
+  push:
+    branches: [main]
+    paths: ["frontend/**", "knowledge_base/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+    inputs:
+      api_url:
+        description: "Backend URL (leave empty for the repository variable, or demo mode if that is unset)"
+        required: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: frontend
+    env:
+      VITE_API_URL: ${{ github.event.inputs.api_url || vars.API_URL }}
+      VITE_PUBLIC_WEB_URL: ${{ vars.PUBLIC_WEB_URL }}
+      APP_VERSION_CODE: ${{ github.run_number }}
+      APP_VERSION_NAME: 0.9.${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - uses: actions/setup-java@v4          # Capacitor 8 / Android Gradle Plugin need JDK 21
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Install
+        run: npm ci
+
+      - name: Check translations and types
+        run: |
+          python3 scripts/i18n_lint.py
+          npx tsc --noEmit
+
+      - name: Build the app's web files and copy them into the Android project
+        run: |
+          VITE_NATIVE=1 npx vite build --outDir dist-app
+          npx cap sync android
+
+      - name: Debug APK (install directly on a phone)
+        working-directory: frontend/android
+        run: ./gradlew --no-daemon assembleDebug
+
+      - name: Signed release APK + Play Store bundle (only when the keystore secrets are set)
+        working-directory: frontend/android
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then echo "No keystore secrets: skipping the signed release build."; exit 0; fi
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          export ANDROID_KEYSTORE_FILE="$RUNNER_TEMP/upload.jks"
+          ./gradlew --no-daemon assembleRelease bundleRelease
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plant-health-android-${{ github.run_number }}
+          if-no-files-found: error
+          path: |
+            frontend/android/app/build/outputs/apk/debug/*.apk
+            frontend/android/app/build/outputs/apk/release/*.apk
+            frontend/android/app/build/outputs/bundle/release/*.aab

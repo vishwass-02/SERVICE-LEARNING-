@@ -1,0 +1,131 @@
+{
+  "counts": {
+    "(unsupported)": {
+      "test_unsupported": 95
+    },
+    "chilli_anthracnose": {
+      "test": 7,
+      "train": 30,
+      "val": 7
+    },
+    "chilli_bacterial_spot": {
+      "val": 7,
+      "train": 29,
+      "test": 7
+    },
+    "chilli_healthy": {
+      "val": 10,
+      "train": 45,
+      "test": 10
+    },
+    "chilli_leaf_curl": {
+      "test": 10,
+      "train": 45,
+      "val": 10
+    },
+    "maize_common_rust": {
+      "test_field": 6,
+      "test": 10,
+      "val": 10,
+      "train": 43
+    },
+    "maize_gray_leaf_spot": {
+      "test_field": 6,
+      "train": 43,
+      "test": 10,
+      "val": 10
+    },
+    "maize_healthy": {
+      "train": 29,
+      "val": 5,
+      "test": 7
+    },
+    "maize_northern_leaf_blight": {
+      "test_field": 6,
+      "train": 44,
+      "test": 9,
+      "val": 10
+    },
+    "potato_early_blight": {
+      "test_field": 6,
+      "val": 10,
+      "train": 44,
+      "test": 10
+    },
+    "potato_healthy": {
+      "val": 7,
+      "train": 27,
+      "test": 6
+    },
+    "potato_late_blight": {
+      "test_field": 6,
+      "train": 43,
+      "test": 10,
+      "val": 10
+    },
+    "rice_bacterial_leaf_blight": {
+      "val": 10,
+      "train": 45,
+      "test": 10
+    },
+    "rice_blast": {
+      "test": 7,
+      "val": 7,
+      "train": 29
+    },
+    "rice_brown_spot": {
+      "test": 10,
+      "train": 45,
+      "val": 10
+    },
+    "rice_healthy": {
+      "val": 7,
+      "train": 29,
+      "test": 7
+    },
+    "tomato_bacterial_spot": {
+      "test_field": 9,
+      "val": 12,
+      "train": 44,
+      "test": 9
+    },
+    "tomato_early_blight": {
+      "test_field": 9,
+      "test": 9,
+      "train": 46,
+      "val": 10
+    },
+    "tomato_healthy": {
+      "test_field": 6,
+      "test": 10,
+      "train": 41,
+      "val": 9
+    },
+    "tomato_late_blight": {
+      "test_field": 9,
+      "test": 10,
+      "train": 45,
+      "val": 10
+    },
+    "tomato_leaf_mold": {
+      "test_field": 9,
+      "test": 10,
+      "train": 43,
+      "val": 10
+    },
+    "tomato_yellow_leaf_curl": {
+      "test_field": 6,
+      "test": 10,
+      "train": 45,
+      "val": 10
+    }
+  },
+  "totals": {
+    "test_field": 78,
+    "test_unsupported": 95,
+    "test": 188,
+    "train": 834,
+    "val": 191
+  },
+  "train_images_dropped_as_near_duplicates_of_test": 0
+}

@@ -1,0 +1,26 @@
+{
+  "pairs": 400,
+  "kept": 398,
+  "skipped": {
+    "no_leaf_found": 2
+  },
+  "splits": {
+    "train": 306,
+    "val": 47,
+    "test": 45
+  },
+  "args": {
+    "size": 320,
+    "leaf_threshold": 0.4
+  },
+  "mean_ignore_pct": 25.0,
+  "label_severity_hist": {
+    "10": 87,
+    "0": 174,
+    "40": 30,
+    "30": 49,
+    "90": 7,
+    "20": 40,
+    "50": 11
+  }
+}

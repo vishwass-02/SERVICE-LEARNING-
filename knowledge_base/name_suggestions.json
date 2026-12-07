@@ -1,0 +1,111 @@
+{
+  "_note": "MACHINE-DRAFTED suggestions to speed up native-speaker review. NOT used by the app. A reviewer approves or corrects each one via frontend/scripts/translations.py; only then is it written into crops.json / diseases.json. Check against a UAS Bangalore / state agriculture department glossary.",
+  "crops": {
+    "tomato": {
+      "kn": "ಟೊಮೆಟೊ",
+      "hi": "टमाटर"
+    },
+    "potato": {
+      "kn": "ಆಲೂಗಡ್ಡೆ",
+      "hi": "आलू"
+    },
+    "rice": {
+      "kn": "ಭತ್ತ",
+      "hi": "धान"
+    },
+    "maize": {
+      "kn": "ಮೆಕ್ಕೆಜೋಳ",
+      "hi": "मक्का"
+    },
+    "chilli": {
+      "kn": "ಮೆಣಸಿನಕಾಯಿ",
+      "hi": "मिर्च"
+    }
+  },
+  "diseases": {
+    "tomato_early_blight": {
+      "kn": "ಮುಂಚಿನ ಅಂಗಮಾರಿ ರೋಗ",
+      "hi": "अगेती झुलसा"
+    },
+    "tomato_late_blight": {
+      "kn": "ತಡವಾದ ಅಂಗಮಾರಿ ರೋಗ",
+      "hi": "पछेती झुलसा"
+    },
+    "tomato_bacterial_spot": {
+      "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಚುಕ್ಕೆ ರೋಗ",
+      "hi": "जीवाणु धब्बा रोग"
+    },
+    "tomato_leaf_mold": {
+      "kn": "ಎಲೆ ಬೂಸ್ಟು ರೋಗ",
+      "hi": "पत्ती फफूंद"
+    },
+    "tomato_yellow_leaf_curl": {
+      "kn": "ಹಳದಿ ಎಲೆ ಮುದುಡು ರೋಗ",
+      "hi": "पीला पत्ती मोड़क रोग"
+    },
+    "tomato_healthy": {
+      "kn": "ಆರೋಗ್ಯಕರ",
+      "hi": "स्वस्थ"
+    },
+    "potato_early_blight": {
+      "kn": "ಮುಂಚಿನ ಅಂಗಮಾರಿ ರೋಗ",
+      "hi": "अगेती झुलसा"
+    },
+    "potato_late_blight": {
+      "kn": "ತಡವಾದ ಅಂಗಮಾರಿ ರೋಗ",
+      "hi": "पछेती झुलसा"
+    },
+    "potato_healthy": {
+      "kn": "ಆರೋಗ್ಯಕರ",
+      "hi": "स्वस्थ"
+    },
+    "rice_blast": {
+      "kn": "ಬೆಂಕಿ ರೋಗ",
+      "hi": "झोंका (ब्लास्ट) रोग"
+    },
+    "rice_bacterial_leaf_blight": {
+      "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಎಲೆ ಅಂಗಮಾರಿ ರೋಗ",
+      "hi": "जीवाणु पत्ती झुलसा"
+    },
+    "rice_brown_spot": {
+      "kn": "ಕಂದು ಚುಕ್ಕೆ ರೋಗ",
+      "hi": "भूरा धब्बा रोग"
+    },
+    "rice_healthy": {
+      "kn": "ಆರೋಗ್ಯಕರ",
+      "hi": "स्वस्थ"
+    },
+    "maize_common_rust": {
+      "kn": "ತುಕ್ಕು ರೋಗ",
+      "hi": "रतुआ (गेरुई) रोग"
+    },
+    "maize_northern_leaf_blight": {
+      "kn": "ಟರ್ಸಿಕಮ್ ಎಲೆ ಅಂಗಮಾರಿ ರೋಗ",
+      "hi": "टर्सिकम पत्ती झुलसा"
+    },
+    "maize_gray_leaf_spot": {
+      "kn": "ಬೂದು ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+      "hi": "धूसर पत्ती धब्बा"
+    },
+    "maize_healthy": {
+      "kn": "ಆರೋಗ್ಯಕರ",
+      "hi": "स्वस्थ"
+    },
+    "chilli_anthracnose": {
+      "kn": "ಚಿಬ್ಬು ರೋಗ (ಹಣ್ಣು ಕೊಳೆ / ತುದಿ ಒಣಗುವಿಕೆ)",
+      "hi": "श्यामवर्ण (एन्थ्रेक्नोज़) – फल सड़न / शीर्ष मरण"
+    },
+    "chilli_leaf_curl": {
+      "kn": "ಎಲೆ ಮುದುಡು ರೋಗ (ಮುರುಟು)",
+      "hi": "पत्ती मोड़क (मुरड़ा) रोग"
+    },
+    "chilli_bacterial_spot": {
+      "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ",
+      "hi": "जीवाणु पत्ती धब्बा"
+    },
+    "chilli_healthy": {
+      "kn": "ಆರೋಗ್ಯಕರ",
+      "hi": "स्वस्थ"
+    }
+  }
+}

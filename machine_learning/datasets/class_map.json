@@ -1,0 +1,237 @@
+{
+  "_meta": {
+    "version": "0.2.0",
+    "description": "Maps each V1 model class to knowledge_base/diseases.json ids and to the folder names inside each source dataset. Phase 4 preprocessing reads this file to build the unified training set.",
+    "verify_after_download": "Folder names for PlantDoc and the Mendeley datasets are taken from their published descriptions. Confirm against the actual archive before running the merge script.",
+    "warning_plantvillage_corn_rust": "In PlantVillage, Corn Common_rust images are on a black background while other classes are on grey. A model can learn the background instead of the disease. Use background removal/leaf crop or add field images (PlantDoc) before trusting this class."
+  },
+  "classes": [
+    {
+      "index": 0,
+      "disease_id": "tomato_bacterial_spot",
+      "sources": {
+        "ds_plantvillage": "Tomato___Bacterial_spot",
+        "ds_plantdoc": "Tomato leaf bacterial spot"
+      }
+    },
+    {
+      "index": 1,
+      "disease_id": "tomato_early_blight",
+      "sources": {
+        "ds_plantvillage": "Tomato___Early_blight",
+        "ds_plantdoc": "Tomato Early blight leaf"
+      }
+    },
+    {
+      "index": 2,
+      "disease_id": "tomato_late_blight",
+      "sources": {
+        "ds_plantvillage": "Tomato___Late_blight",
+        "ds_plantdoc": "Tomato leaf late blight"
+      }
+    },
+    {
+      "index": 3,
+      "disease_id": "tomato_leaf_mold",
+      "sources": {
+        "ds_plantvillage": "Tomato___Leaf_Mold",
+        "ds_plantdoc": "Tomato mold leaf"
+      }
+    },
+    {
+      "index": 4,
+      "disease_id": "tomato_yellow_leaf_curl",
+      "sources": {
+        "ds_plantvillage": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "ds_plantdoc": "Tomato leaf yellow virus"
+      }
+    },
+    {
+      "index": 5,
+      "disease_id": "tomato_healthy",
+      "sources": {
+        "ds_plantvillage": "Tomato___healthy",
+        "ds_plantdoc": "Tomato leaf"
+      }
+    },
+    {
+      "index": 6,
+      "disease_id": "potato_early_blight",
+      "sources": {
+        "ds_plantvillage": "Potato___Early_blight",
+        "ds_plantdoc": "Potato leaf early blight"
+      }
+    },
+    {
+      "index": 7,
+      "disease_id": "potato_late_blight",
+      "sources": {
+        "ds_plantvillage": "Potato___Late_blight",
+        "ds_plantdoc": "Potato leaf late blight"
+      }
+    },
+    {
+      "index": 8,
+      "disease_id": "potato_healthy",
+      "sources": {
+        "ds_plantvillage": "Potato___healthy"
+      }
+    },
+    {
+      "index": 9,
+      "disease_id": "rice_blast",
+      "sources": {
+        "ds_rice_sethy": "Blast",
+        "ds_rice_bd5": "Blast"
+      }
+    },
+    {
+      "index": 10,
+      "disease_id": "rice_bacterial_leaf_blight",
+      "sources": {
+        "ds_rice_sethy": "Bacterialblight",
+        "ds_riceleafbd": "Bacterial Leaf Blight",
+        "ds_rice_uci": "Bacterial leaf blight"
+      }
+    },
+    {
+      "index": 11,
+      "disease_id": "rice_brown_spot",
+      "sources": {
+        "ds_rice_sethy": "Brownspot",
+        "ds_riceleafbd": "Brown Spot",
+        "ds_rice_uci": "Brown spot"
+      }
+    },
+    {
+      "index": 12,
+      "disease_id": "rice_healthy",
+      "sources": {
+        "ds_riceleafbd": "Healthy",
+        "ds_rice_bd5": "Normal Leaf"
+      }
+    },
+    {
+      "index": 13,
+      "disease_id": "maize_common_rust",
+      "sources": {
+        "ds_plantvillage": "Corn_(maize)___Common_rust_",
+        "ds_plantdoc": "Corn rust leaf"
+      }
+    },
+    {
+      "index": 14,
+      "disease_id": "maize_gray_leaf_spot",
+      "sources": {
+        "ds_plantvillage": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "ds_plantdoc": "Corn Gray leaf spot"
+      }
+    },
+    {
+      "index": 15,
+      "disease_id": "maize_northern_leaf_blight",
+      "sources": {
+        "ds_plantvillage": "Corn_(maize)___Northern_Leaf_Blight",
+        "ds_plantdoc": "Corn leaf blight"
+      }
+    },
+    {
+      "index": 16,
+      "disease_id": "maize_healthy",
+      "sources": {
+        "ds_plantvillage": "Corn_(maize)___healthy"
+      }
+    },
+    {
+      "index": 17,
+      "disease_id": "chilli_anthracnose",
+      "sources": {
+        "ds_chili_bd": "Anthracnose"
+      }
+    },
+    {
+      "index": 18,
+      "disease_id": "chilli_bacterial_spot",
+      "sources": {
+        "ds_chili_krishna": "Bacterial Spot",
+        "ds_chilli_bd_8814": "Bacterial_Spot"
+      }
+    },
+    {
+      "index": 19,
+      "disease_id": "chilli_leaf_curl",
+      "sources": {
+        "ds_chili_bd": "Leaf Curl Disease",
+        "ds_chili_krishna": "Curl Virus",
+        "ds_chilli_bd_8814": "Curl_Virus"
+      }
+    },
+    {
+      "index": 20,
+      "disease_id": "chilli_healthy",
+      "sources": {
+        "ds_chili_bd": "Fresh Leaf",
+        "ds_chili_krishna": "Healthy",
+        "ds_chilli_bd_8814": "Healthy_Leaf"
+      }
+    }
+  ],
+  "excluded_on_purpose": {
+    "ds_rice_bd5/Narrow Brown Spot": "Different pathogen from brown spot — do NOT merge into rice_brown_spot.",
+    "Pepper,_bell___Bacterial_spot (PlantVillage)": "Bell pepper, not chilli. Use only as an optional pre-training aid, never in the chilli test set.",
+    "chilli Cercospora / nutrient deficiency / powdery mildew / white spot": "Not V1 classes. Keep them as an 'unsupported' pool for uncertainty testing (Phase 4).",
+    "Tomato Septoria, Target spot, Mosaic, Spider mites (PlantVillage)": "Not V1 classes. Keep for uncertainty testing."
+  },
+  "unsupported_sources": {
+    "_note": "Images the model must answer 'Not sure' for (SRS NFR-3). Never used for training classes. Add your own photos under ds_local_unsupported/.",
+    "ds_plantvillage": [
+      "Tomato___Septoria_leaf_spot",
+      "Tomato___Target_Spot",
+      "Tomato___Tomato_mosaic_virus",
+      "Tomato___Spider_mites Two-spotted_spider_mite",
+      "Pepper,_bell___Bacterial_spot",
+      "Pepper,_bell___healthy",
+      "Apple___Apple_scab",
+      "Grape___Black_rot",
+      "Soybean___healthy",
+      "Squash___Powdery_mildew"
+    ],
+    "ds_rice_bd5": [
+      "Narrow Brown Spot",
+      "Sheath Blight",
+      "Tungro"
+    ],
+    "ds_rice_sethy": [
+      "Tungro"
+    ],
+    "ds_chili_bd": [
+      "Cercospora Leaf Spot"
+    ],
+    "ds_chili_krishna": [
+      "Cercospora Leaf Spot",
+      "Nutrition Deficiency",
+      "White Spot"
+    ],
+    "ds_chilli_bd_8814": [
+      "Cercospora_Leaf_Spot",
+      "Nutrient_Deficiency",
+      "Powdery_Mildew"
+    ],
+    "ds_local_unsupported": [
+      "*"
+    ]
+  },
+  "field_test_sources": {
+    "_note": "Images used ONLY for the field test set (NFR-2), never for training.",
+    "ds_plantdoc": "subfolder named 'test' (PlantDoc's own test split)",
+    "ds_local_field": "folders named by disease_id, e.g. ds_local_field/tomato_early_blight/*.jpg"
+  },
+  "skip_path_parts": [
+    "grayscale",
+    "segmented",
+    "augmented",
+    "augmented dataset",
+    "augmented_dataset",
+    "aug"
+  ]
+}

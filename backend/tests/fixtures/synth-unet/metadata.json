@@ -1,0 +1,68 @@
+{
+  "name": "synth-unet",
+  "kind": "segmenter",
+  "created_at": "2026-11-24T17:30:59+00:00",
+  "arch": "unet_scratch",
+  "params": 1967075,
+  "classes": [
+    "background",
+    "leaf",
+    "lesion"
+  ],
+  "input": {
+    "height": 128,
+    "width": 128,
+    "channels": 3,
+    "dtype": "float32",
+    "range": [
+      0,
+      255
+    ],
+    "color": "RGB",
+    "stored_short_side": 320,
+    "resize": "short side to stored_short_side (bicubic), centre-square crop, bilinear resize (TF, no antialias)"
+  },
+  "output": "per-pixel logits [background, leaf, lesion]",
+  "severity": {
+    "formula": "lesion / (leaf + lesion) * 100",
+    "min_leaf_fraction": 0.03,
+    "generic_bands": [
+      {
+        "band": "low",
+        "max_pct": 5
+      },
+      {
+        "band": "moderate",
+        "max_pct": 25
+      },
+      {
+        "band": "high",
+        "max_pct": 100
+      }
+    ],
+    "min_healthy_fraction": 0.005
+  },
+  "temperature": 1.0,
+  "confidence_threshold": 0.0,
+  "is_demo": true,
+  "metrics": {
+    "lesion_iou": 0.9903,
+    "mean_iou": 0.9954,
+    "severity_mae_pts": 3.65,
+    "targets": {
+      "lesion IoU >= 0.50": {
+        "value": 0.9903,
+        "pass": 1.0
+      },
+      "severity MAE <= 5 pts": {
+        "value": 3.65,
+        "pass": true
+      }
+    }
+  },
+  "tflite_pixel_agreement": 0.9998,
+  "files": {
+    "model_fp16.tflite": "c730e485cc1a6ecc35e745d875234eefe6357683ff59939c57f199c72931a7d1"
+  },
+  "notes": "SYNTHETIC smoke-test severity model for backend tests. Not a real model."
+}

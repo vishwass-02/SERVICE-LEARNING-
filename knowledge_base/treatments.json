@@ -1,0 +1,477 @@
+{
+  "_meta": {
+    "version": "0.1.0",
+    "last_reviewed": "2026-11-24",
+    "display_policy": [
+      "Cultural, preventive and biological steps may be shown once the disease entry is source_cited.",
+      "Chemical entries are stored exactly as published (dose_as_published) and are HIDDEN in the app while chemical_review.status != 'approved'. Until then the app shows: 'For chemical control, consult your local Krishi Vigyan Kendra (KVK) or Raitha Samparka Kendra.'",
+      "Before approving any chemical entry: confirm current CIB&RC registration for that crop (ref cib_rc_registration), confirm label dose, and add pre-harvest interval.",
+      "The AI assistant (Phase 6, optional) may only rephrase entries from this file. It must never generate a product name, dose or interval that is not here."
+    ],
+    "dose_note": "Doses are copied from the cited source. Units differ by source (per litre, per ha, per acre, % spray). Do not convert or combine them in code."
+  },
+  "treatments": [
+    {
+      "disease_id": "tomato_early_blight",
+      "cultural": [
+        "Remove and destroy infected crop debris",
+        "Rotate with a non-solanaceous crop; avoid fields intensively used for potato",
+        "Avoid overhead irrigation late in the day"
+      ],
+      "biological": [
+        {
+          "agent": "Trichoderma asperellum",
+          "dose_as_published": "4 g/kg seed (seed treatment)",
+          "source": "tnau_tomato_early_blight"
+        },
+        {
+          "agent": "Trichoderma viride or Pseudomonas fluorescens",
+          "dose_as_published": "5 g/100 g seed",
+          "source": "tnau_tomato_organic"
+        }
+      ],
+      "chemical": [],
+      "preventive": [
+        "Use certified seed",
+        "Keep plants well nourished — stressed plants are more susceptible"
+      ],
+      "seek_expert_if": [
+        "Lesions appear on fruit",
+        "More than about 1 in 4 leaves affected"
+      ],
+      "chemical_review": {
+        "status": "not_applicable",
+        "notes": "No chemical dose captured yet from a cited source.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "tomato_late_blight",
+      "cultural": [
+        "Remove infected plants and volunteer potato/tomato plants nearby",
+        "Improve spacing and airflow",
+        "Avoid planting next to potato fields"
+      ],
+      "biological": [
+        {
+          "agent": "Trichoderma asperellum (viride)",
+          "dose_as_published": "1.0 kg/acre soil application",
+          "source": "tnau_tomato_late_blight"
+        }
+      ],
+      "chemical": [],
+      "preventive": [
+        "Monitor closely during cool, cloudy, wet spells — the disease spreads within days"
+      ],
+      "seek_expert_if": [
+        "Any suspected case — late blight can destroy a field quickly"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "Fill from TNAU/IIHR tomato package of practices.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "tomato_bacterial_spot",
+      "cultural": [
+        "Use disease-free seed and transplants",
+        "Avoid working among wet plants",
+        "Remove badly infected plants and debris",
+        "Avoid overhead irrigation"
+      ],
+      "biological": [],
+      "chemical": [
+        {
+          "active_ingredient": "Streptocycline (streptomycin sulphate + tetracycline hydrochloride)",
+          "dose_as_published": "40-100 ppm (20 g/ac)",
+          "source": "tnau_tomato_bacterial_spot"
+        }
+      ],
+      "preventive": [
+        "Crop rotation",
+        "Sanitise tools and stakes"
+      ],
+      "seek_expert_if": [
+        "Fruit spots appear"
+      ],
+      "chemical_review": {
+        "status": "rejected",
+        "notes": "Streptomycin + tetracycline: Government of India draft order (Dec 2021) prohibits agricultural use, with a complete ban from 1 Jan 2024 (ref india_strepto_tetra_order_2021). Final gazette status not verified — kept out of the app.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "tomato_leaf_mold",
+      "cultural": [
+        "Ventilate polyhouses and increase spacing to lower humidity",
+        "Avoid wetting leaves when watering",
+        "Remove and destroy infected leaves and crop debris; clean structures between crops"
+      ],
+      "biological": [],
+      "chemical": [],
+      "preventive": [
+        "Use leaf-mould-resistant varieties where available (resistance can break down as new races appear)"
+      ],
+      "seek_expert_if": [
+        "Spreading under polyhouse conditions"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "Source missing for the disease entry itself.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "tomato_yellow_leaf_curl",
+      "cultural": [
+        "Raise the nursery under protected (insect-proof) conditions",
+        "Grow sorghum, maize or bajra as a barrier crop",
+        "Use disease-free seed",
+        "Yellow sticky traps @ 5 nos./ac to monitor whiteflies",
+        "Remove the alternate weed host Abutilon indicum",
+        "Uproot and destroy infected plants early"
+      ],
+      "biological": [],
+      "chemical": [],
+      "preventive": [
+        "Grow ToLCV-resistant varieties (several were bred and tested in Karnataka)",
+        "Use barrier/border crops to reduce whitefly entry"
+      ],
+      "seek_expert_if": [
+        "Whitefly numbers rising on traps",
+        "Curling seen in a young crop"
+      ],
+      "notes": "There is no cure for an infected plant. Management targets the whitefly and prevention.",
+      "chemical_review": {
+        "status": "pending",
+        "notes": "Any insecticide here targets the vector, not the virus; needs a cited source.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "potato_early_blight",
+      "cultural": [
+        "Use disease-free seed tubers",
+        "Remove crop debris after harvest"
+      ],
+      "biological": [],
+      "chemical": [
+        {
+          "active_ingredient": "Zineb or Captan",
+          "dose_as_published": "0.2% spray, started very early and repeated every 15–20 days",
+          "source": "tnau_potato_early_blight"
+        }
+      ],
+      "preventive": [
+        "Balanced manuring — poorly manured crops are more affected"
+      ],
+      "seek_expert_if": [
+        "Rapid spread across the field"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "Confirm current registration status of zineb for potato with CIB&RC before approval.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "potato_late_blight",
+      "cultural": [
+        "Remove ground creepers and volunteer plants that harbour infection",
+        "Use certified, disease-free seed tubers"
+      ],
+      "biological": [],
+      "chemical": [
+        {
+          "active_ingredient": "Mancozeb or Chlorothalonil",
+          "dose_as_published": "2 g/litre, sprayed at 45, 60 and 75 days after planting",
+          "source": "tnau_potato_horticulture"
+        }
+      ],
+      "preventive": [
+        "Grow late-blight-resistant varieties",
+        "Time protective sprays using weather-based forecasts (e.g. ICAR-CPRI JHULSACAST) instead of a fixed calendar"
+      ],
+      "seek_expert_if": [
+        "Any suspected case during cool, wet weather"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "Add pre-harvest interval.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "rice_blast",
+      "cultural": [
+        "Grow resistant varieties — the most practical control",
+        "Avoid excess nitrogen; apply in splits",
+        "Remove collateral weed hosts"
+      ],
+      "biological": [],
+      "chemical": [
+        {
+          "active_ingredient": "Carbendazim or Tricyclazole",
+          "dose_as_published": "1 g/litre water, when leaf area damage reaches 5% or neck infection 1–2%",
+          "source": "tnau_rice_diseases"
+        },
+        {
+          "active_ingredient": "Tricyclazole",
+          "dose_as_published": "500 g/ha in 500 litres water (NE monsoon 2026 advisory)",
+          "source": "tnau_ne_monsoon_2026"
+        }
+      ],
+      "preventive": [
+        "Seed treatment before sowing",
+        "Watch closely when nights are cool and humidity is high"
+      ],
+      "seek_expert_if": [
+        "Neck blast at panicle emergence"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "Two sources give doses in different units; keep both, do not merge.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "rice_bacterial_leaf_blight",
+      "cultural": [
+        "Avoid excess nitrogen",
+        "Avoid deep standing water and flooding where possible",
+        "Destroy infected stubble"
+      ],
+      "biological": [],
+      "organic": [
+        {
+          "input": "Neem oil 3% or NSKE 5% spray",
+          "source": "tnau_rice_organic"
+        }
+      ],
+      "chemical": [
+        {
+          "active_ingredient": "Bleaching powder",
+          "dose_as_published": "5 kg/ha in irrigation water, if kresek symptoms are seen in transplanted fields",
+          "source": "tnau_psr_nov_2023"
+        },
+        {
+          "active_ingredient": "Streptomycin sulphate + tetracycline combination with copper oxychloride",
+          "dose_as_published": "100 g + 1.25 kg/ha; repeat after 15 days if needed",
+          "source": "tnau_psr_nov_2023"
+        }
+      ],
+      "preventive": [
+        "Use disease-free seed"
+      ],
+      "seek_expert_if": [
+        "Kresek (seedling wilt) seen in the main field"
+      ],
+      "chemical_review": {
+        "status": "rejected",
+        "notes": "Streptomycin + tetracycline: Government of India draft order (Dec 2021) prohibits agricultural use, with a complete ban from 1 Jan 2024 (ref india_strepto_tetra_order_2021). Final gazette status not verified — kept out of the app.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      },
+      "chemical_split_note": "Bleaching powder entry is unaffected by the antibiotic order but stays hidden because the whole chemical section is rejected; split it into its own reviewed entry if an expert approves it."
+    },
+    {
+      "disease_id": "rice_brown_spot",
+      "cultural": [
+        "Correct soil nutrient deficiencies",
+        "Control leaf folder, plant hopper and mites that create entry wounds"
+      ],
+      "biological": [
+        {
+          "agent": "Bacillus subtilis",
+          "dose_as_published": "10 g/kg seed (seed treatment or soaking)",
+          "source": "tnau_ne_monsoon_2026"
+        }
+      ],
+      "chemical": [
+        {
+          "active_ingredient": "Captan or Thiram",
+          "dose_as_published": "2.0 g/kg seed (seed treatment)",
+          "source": "tnau_ne_monsoon_2026"
+        }
+      ],
+      "preventive": [
+        "Use clean seed"
+      ],
+      "seek_expert_if": [
+        "Grain discolouration at maturity"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "maize_common_rust",
+      "cultural": [
+        "Manage crop residue through sanitation, tillage and crop rotation",
+        "Grow tolerant hybrids"
+      ],
+      "biological": [],
+      "chemical": [
+        {
+          "active_ingredient": "Azoxystrobin 18.2% w/w + Difenoconazole 11.4% w/w SC",
+          "dose_as_published": "0.1% spray (for leaf blights and rust)",
+          "source": "icar_iimr_state_recommendations"
+        },
+        {
+          "active_ingredient": "Mancozeb (Dithane M-45)",
+          "dose_as_published": "2.5-4 g/L of water at first appearance of pustules; if severe, three sprays at 15-day intervals",
+          "source": "icar_iimr_disease_mgmt"
+        }
+      ],
+      "preventive": [
+        "Scout lower and middle leaves during cool, moist weather"
+      ],
+      "seek_expert_if": [
+        "Pustules on upper leaves before tasselling"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "maize_northern_leaf_blight",
+      "cultural": [
+        "Crop rotation",
+        "Bury or remove infected residue",
+        "Grow resistant hybrids"
+      ],
+      "biological": [],
+      "chemical": [
+        {
+          "active_ingredient": "Thiram 75 WP or Captan 50 WP (seed treatment)",
+          "dose_as_published": "2 g per kg of seed before sowing",
+          "source": "icar_iimr_disease_mgmt"
+        },
+        {
+          "active_ingredient": "Mancozeb 75 WP or Hexaconazole 5 EC",
+          "dose_as_published": "2.5 g Mancozeb or 1 ml Hexaconazole per litre, immediately after symptoms appear; repeat after 15 days",
+          "source": "icar_iimr_disease_mgmt"
+        },
+        {
+          "active_ingredient": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+          "dose_as_published": "1 ml per litre of water; repeat after 15 days",
+          "source": "icar_iimr_disease_mgmt"
+        }
+      ],
+      "preventive": [],
+      "seek_expert_if": [
+        "Lesions reach the ear leaf before grain fill"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "Replaced unverified Pseudomonas entry with ICAR-IIMR doses (Nov 2026).",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "maize_gray_leaf_spot",
+      "cultural": [
+        "Crop rotation",
+        "Reduce surface residue",
+        "Grow tolerant hybrids"
+      ],
+      "biological": [],
+      "chemical": [],
+      "preventive": [],
+      "seek_expert_if": [
+        "Spreading rapidly in warm humid weather"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "No cited source yet.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "chilli_anthracnose",
+      "cultural": [
+        "Use disease-free seed (the pathogen is seed-borne)",
+        "Remove and destroy infected fruits and dead twigs",
+        "Harvest ripe fruit promptly, especially before rainy spells"
+      ],
+      "biological": [],
+      "chemical": [],
+      "preventive": [
+        "Avoid prolonged fruit wetness"
+      ],
+      "seek_expert_if": [
+        "Fruit rot during ripening"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "Needs TNAU/UAS chilli package-of-practices source.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "chilli_leaf_curl",
+      "cultural": [
+        "Uproot and destroy infected plants early",
+        "Raise nursery under insect-proof net",
+        "Remove weed hosts",
+        "Use yellow sticky traps to monitor whiteflies"
+      ],
+      "biological": [],
+      "chemical": [],
+      "preventive": [
+        "Grow leaf-curl tolerant/resistant varieties (the most effective long-term option per Indian reviews)",
+        "Border crops (e.g. maize/sorghum rows) to reduce whitefly entry"
+      ],
+      "seek_expert_if": [
+        "Unsure whether curling is virus, thrips or mites — treatment differs"
+      ],
+      "notes": "Virus has no cure. Curling from thrips or mites needs different management, so confirm the cause.",
+      "chemical_review": {
+        "status": "pending",
+        "notes": "",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    },
+    {
+      "disease_id": "chilli_bacterial_spot",
+      "cultural": [
+        "Use disease-free seed",
+        "Remove badly infected plants",
+        "Avoid overhead irrigation"
+      ],
+      "biological": [],
+      "chemical": [],
+      "preventive": [
+        "Crop rotation with non-solanaceous crops"
+      ],
+      "seek_expert_if": [
+        "Stem cankers or fruit spots appear"
+      ],
+      "chemical_review": {
+        "status": "pending",
+        "notes": "TNAU page lists management; re-read and capture.",
+        "reviewed_by": null,
+        "reviewed_at": null
+      }
+    }
+  ]
+}

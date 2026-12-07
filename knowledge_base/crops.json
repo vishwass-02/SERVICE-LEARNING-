@@ -1,0 +1,11 @@
+{
+  "_meta": {"version": "0.1.0", "last_reviewed": "2026-11-24"},
+  "crops": [
+    {"id": "tomato", "names": {"en": "Tomato", "kn": null, "hi": null}, "scientific_name": "Solanum lycopersicum", "family": "Solanaceae", "v1_supported": true},
+    {"id": "potato", "names": {"en": "Potato", "kn": null, "hi": null}, "scientific_name": "Solanum tuberosum", "family": "Solanaceae", "v1_supported": true},
+    {"id": "rice",   "names": {"en": "Rice (Paddy)", "kn": null, "hi": null}, "scientific_name": "Oryza sativa", "family": "Poaceae", "v1_supported": true},
+    {"id": "maize",  "names": {"en": "Maize", "kn": null, "hi": null}, "scientific_name": "Zea mays", "family": "Poaceae", "v1_supported": true},
+    {"id": "chilli", "names": {"en": "Chilli", "kn": null, "hi": null}, "scientific_name": "Capsicum annuum", "family": "Solanaceae", "v1_supported": true}
+  ],
+  "_translation_note": "Kannada and Hindi names are left null on purpose. They must be filled by a native speaker and checked against a UAS Bangalore / state agriculture department glossary in Phase 9, not machine-translated."
+}

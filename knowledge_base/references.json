@@ -1,0 +1,414 @@
+{
+  "_meta": {
+    "description": "Source registry. Every disease, treatment and dataset entry cites ids from this file.",
+    "last_reviewed": "2026-11-24",
+    "note": "URLs with spaces are percent-encoded. Re-check each link at each review cycle; TNAU pages are periodically moved."
+  },
+  "references": [
+    {
+      "id": "tnau_tomato_early_blight",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Tomato — Early Blight: Alternaria solani",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_2.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_tomato_late_blight",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Tomato — Late blight: Phytophthora infestans (Crop production guide – Horticulture 2020)",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_8.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_tomato_organic",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Organic Farming — Tomato disease management",
+      "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_tomato_diseases.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_potato_early_blight",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Potato — Early blight: Alternaria solani",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_2.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_potato_late_blight",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Potato — Late blight: Phytophthora infestans",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_1.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_potato_horticulture",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Horticulture — Vegetables — Potato (package of practices)",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_potato.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_rice_diseases",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Crop protection — Paddy diseases (blast, bacterial leaf blight, others)",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cereals_paddy.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_rice_blast",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Rice — Blast: Magnaporthe oryzae",
+      "url": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_1.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_rice_organic",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Organic package of practices for rice — disease management",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_organic%20Dieases%20mgmt.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_disease_mgmt_chapter",
+      "type": "extension",
+      "publisher": "TNAU Centre for Plant Protection Studies",
+      "title": "Management of diseases of important agriculture crops of Tamil Nadu (Renukadevi, Nakkeeran, Alice)",
+      "url": "https://agritech.tnau.ac.in/pdf/8.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_psr_nov_2023",
+      "type": "advisory",
+      "publisher": "TNAU Centre for Plant Protection Studies",
+      "title": "Pest forecast for the month of November 2023",
+      "url": "https://agritech.tnau.ac.in/crop_protection/pdf/2023/CPPS-PSR-November%202023.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_ne_monsoon_2026",
+      "type": "advisory",
+      "publisher": "TNAU",
+      "title": "North-East monsoon 2026 pest and disease alert",
+      "url": "https://agritech.tnau.ac.in/ta/pdf/NE%20monsoon%20alert.docx%2028.10.26%20(1).pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_maize_leaf_blight",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Maize — Leaf blight: Exserohilum turcicum",
+      "url": "https://agritech.tnau.ac.in/crop_protection/maize_disease_new/maize_2.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_maize_rust",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Maize — Rust: Puccinia sorghi",
+      "url": "https://agritech.tnau.ac.in/crop_protection/maize_disease_new/maize_4.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "icar_iimr_state_recommendations",
+      "type": "government",
+      "publisher": "ICAR-Indian Institute of Maize Research",
+      "title": "State recommendation for pest and disease management (maize)",
+      "url": "https://iimr.icar.gov.in/?p=1212",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_chilli_bacterial_spot",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Chilli — Bacterial leaf spot: Xanthomonas campestris pv. vesicatoria",
+      "url": "https://agritech.tnau.ac.in/crop_protection/chilli_diseases_4.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_chilli_anthracnose",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Chilli — Anthracnose: Colletotrichum capsici",
+      "url": "https://agritech.tnau.ac.in/crop_protection/chilli_phdiseases_2.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "dfid_tolcv_india",
+      "type": "research_report",
+      "publisher": "UK DFID Crop Protection Programme / NRI with UAS Bangalore",
+      "title": "Sustainable management of Bemisia tabaci and tomato leaf curl virus (ToLCV) on tomato in India",
+      "url": "https://www.gov.uk/research-for-development-outputs/final-technical-report-sustainable-management-of-bemisia-tabaci-and-tomato-leaf-curl-virus-tlcv-on-tomato-in-india",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "worldveg_whitefly_guide",
+      "type": "training_manual",
+      "publisher": "World Vegetable Center (AVRDC)",
+      "title": "Whitefly management in tomato — training course guide",
+      "url": "https://worldveg.tind.io/record/66434/files/eb0498.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "cib_rc_registration",
+      "type": "regulator",
+      "publisher": "Central Insecticides Board & Registration Committee, Govt. of India",
+      "title": "Registered pesticides and banned/restricted lists — check before publishing any chemical entry",
+      "url": "https://ppqs.gov.in/divisions/cib-rc",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_plantvillage",
+      "type": "dataset",
+      "publisher": "Hughes & Salathé / Mendeley Data",
+      "title": "PlantVillage (54,303 images, 38 classes, CC0 1.0)",
+      "url": "https://data.mendeley.com/datasets/tywbtsjrjv/1",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_plantdoc",
+      "type": "dataset",
+      "publisher": "Singh et al. (2020)",
+      "title": "PlantDoc — field images of 13 species / 27 classes",
+      "url": "https://github.com/pratikkayal/PlantDoc-Dataset",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_rice_sethy",
+      "type": "dataset",
+      "publisher": "Sethy et al., Sambalpur University / Mendeley Data",
+      "title": "Rice Leaf Disease Image Samples (5,932 images: bacterial blight, blast, brown spot, tungro)",
+      "url": "https://data.mendeley.com/datasets/fwcj7stb8r/2",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_riceleafbd",
+      "type": "dataset",
+      "publisher": "Rimi & Chowdhury / Mendeley Data",
+      "title": "RiceLeafBD real-field dataset (1,555 images: healthy, BLB, brown spot, tungro)",
+      "url": "https://data.mendeley.com/datasets/kx9rx8p2mz",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_rice_bd5",
+      "type": "dataset",
+      "publisher": "Mendeley Data",
+      "title": "RiceLeafDisease-BD5 (2,545 images: blast, narrow brown spot, sheath blight, tungro, normal)",
+      "url": "https://data.mendeley.com/datasets/sjkptpgv79",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_rice_uci",
+      "type": "dataset",
+      "publisher": "UCI ML Repository (Prajapati et al.)",
+      "title": "Rice Leaf Diseases (120 images: BLB, brown spot, leaf smut)",
+      "url": "https://archive.ics.uci.edu/dataset/486/rice",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_chili_bd",
+      "type": "dataset",
+      "publisher": "Mendeley Data",
+      "title": "Chili Leaf Disease Dataset — anthracnose, Cercospora leaf spot, leaf curl, healthy (~1,544 smartphone images, Bangladesh)",
+      "url": "https://data.mendeley.com/datasets/wzc6r6w5w5",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_chili_krishna",
+      "type": "dataset",
+      "publisher": "Mendeley Data",
+      "title": "Chili leaf diseases, Krishna River Basin, Deccan Plateau, India (1,856 originals: bacterial spot, curl virus, Cercospora, nutrition deficiency, white spot, healthy)",
+      "url": "https://data.mendeley.com/datasets/ymt8k9bjkn",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_chilli_bd_8814",
+      "type": "dataset",
+      "publisher": "Mendeley Data",
+      "title": "Chilli Leaf Disease Image Dataset (8,814 images: bacterial, Cercospora, curl virus, healthy, nutrient deficiency, powdery mildew)",
+      "url": "https://data.mendeley.com/datasets/tm3v4zmh7c",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_multicrop_tn",
+      "type": "dataset",
+      "publisher": "Mendeley Data",
+      "title": "Multi-Crop Disease Dataset — Tamil Nadu field images incl. chilli, bounding boxes",
+      "url": "https://data.mendeley.com/datasets/6243z8r6t6",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "icar_cpri_late_blight",
+      "type": "government",
+      "publisher": "ICAR-Central Potato Research Institute",
+      "title": "Diseases and pests of potato and their management (Sanjeev Sharma) — late blight weather requirements",
+      "url": "https://cpri.icar.gov.in/AddLink/getIMG/6065",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "icar_jhulsacast_punjab",
+      "type": "research",
+      "publisher": "Potato Journal (ICAR)",
+      "title": "Forecasting late blight of potato in Punjab using JHULSACAST model",
+      "url": "https://epubs.icar.org.in/index.php/PotatoJ/article/view/32182",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "icar_iihr_tomato_late_blight",
+      "type": "government",
+      "publisher": "Indian Horticulture (ICAR) / ICAR-IIHR",
+      "title": "Late blight disease of tomato: a serious problem for Indian tomato farmers",
+      "url": "https://epubs.icar.org.in/index.php/IndHort/article/download/164935/64599/508183",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "rhs_tomato_leaf_mould",
+      "type": "extension",
+      "publisher": "Royal Horticultural Society (UK)",
+      "title": "Tomato leaf mould (Fulvia fulva)",
+      "url": "https://www.rhs.org.uk/disease/tomato-leaf-mould",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "uky_tomato_leaf_mold",
+      "type": "extension",
+      "publisher": "University of Kentucky Extension Plant Pathology",
+      "title": "Leaf mold of tomato (PPFS-VG-52)",
+      "url": "https://plantpathology.ca.uky.edu/sites/plantpathology.ca.uky.edu/files/PPFS-VG-52.pdf",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_tomato_leaf_curl",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Tomato — Leaf curl: Tomato leaf curl virus (updated Jun 2023)",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_6.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_tomato_bacterial_spot",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Tomato — Bacterial leaf spot: Xanthomonas axonopodis pv. vesicatoria (updated Jun 2023)",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_11.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "icar_iimr_disease_mgmt",
+      "type": "government",
+      "publisher": "ICAR-Indian Institute of Maize Research",
+      "title": "Maize disease management (MLB, TLB, common rust, others)",
+      "url": "https://iimr.icar.gov.in/?p=2134",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "frontiers_maize_foliar_2024",
+      "type": "research",
+      "publisher": "Frontiers in Plant Science (Nsibo, Barnes, Berger 2024)",
+      "title": "Population biology and management of maize foliar pathogens E. turcicum, Cercospora zeina and Bipolaris maydis",
+      "url": "https://doi.org/10.3389/fpls.2024.1404483",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "frontiers_chili_leaf_curl_2022",
+      "type": "research",
+      "publisher": "Frontiers in Microbiology (Shingote et al. 2022)",
+      "title": "Chili leaf curl disease: molecular mechanisms, impact, challenges and management in the Indian subcontinent",
+      "url": "https://doi.org/10.3389/fmicb.2022.899512",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tnau_chilli_pests",
+      "type": "extension",
+      "publisher": "TNAU Agritech Portal",
+      "title": "Chilli pests — thrips (upward leaf curl), aphids, mites",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insect-veg_chillies_pest&disease.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "india_strepto_tetra_order_2021",
+      "type": "regulator",
+      "publisher": "Ministry of Agriculture & Farmers Welfare (reported by Down To Earth)",
+      "title": "Draft order: Prohibition of Streptomycin + Tetracycline in agriculture, 2021 (complete ban from 1 Jan 2024)",
+      "url": "https://www.downtoearth.org.in/news/agriculture/union-agriculture-ministry-prohibits-use-of-tb-antibiotics-on-crops-80785",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "ds_plantseg",
+      "type": "dataset",
+      "publisher": "Wei et al., University of Queensland / Zenodo",
+      "title": "PlantSeg — 11,400 in-the-wild images with lesion masks, 115 diseases, 34 plants (CC BY-NC 4.0)",
+      "url": "https://zenodo.org/records/17719108",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "cpri_jhulsacast_punjab",
+      "type": "journal",
+      "publisher": "Potato Journal (ICAR)",
+      "title": "Forecasting late blight of potato in Punjab using JHULSACAST model",
+      "url": "https://epubs.icar.org.in/index.php/PotatoJ/article/view/32182",
+      "accessed": "2026-11-24",
+      "note": "7-day moving sum: RH > 85% for ≥ 90 h and 7.2–26.6 °C for ≥ 115 h → late blight within ~10 days."
+    },
+    {
+      "id": "cpri_late_blight_forecasting",
+      "type": "extension",
+      "publisher": "ICAR-Central Potato Research Institute",
+      "title": "Late blight forecasting (JHULSACAST, INDO-BLIGHTCAST) — presentation",
+      "url": "https://cpri.icar.gov.in/AddLink/getIMG/6065",
+      "accessed": "2026-11-24",
+      "note": "Rainy-year and non-rainy-year JHULSACAST variants; temperature 7.2–26.6 °C."
+    },
+    {
+      "id": "ucipm_dsv_table",
+      "type": "extension",
+      "publisher": "UC IPM, University of California",
+      "title": "Models: Disease Severity Table (TOM-CAST DSV)",
+      "url": "https://ipm.ucanr.edu/DISEASE/DATABASE/dsvtable.html",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "madden_1978_fast",
+      "type": "journal",
+      "publisher": "Phytopathology 68:1354–1358",
+      "title": "Madden, Pennypacker & MacNab (1978). FAST, a forecast system for Alternaria solani on tomato",
+      "url": "https://apsnet.org/publications/phytopathology/backissues/Documents/1978Articles/Phyto68n09_1354.PDF",
+      "accessed": "2026-11-24"
+    },
+    {
+      "id": "tomcast_potato_china_2023",
+      "type": "journal",
+      "publisher": "PMC (open access)",
+      "title": "Evaluating the applicability of the TOMCAST model for the control of potato early blight in China",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10143635/",
+      "accessed": "2026-11-24",
+      "note": "Uses DSV threshold 15 for potato."
+    },
+    {
+      "id": "crri_rice_forecasting_1971",
+      "type": "journal",
+      "publisher": "Proc. National Academy of Sciences India, Sec. B",
+      "title": "Padmanabhan, Chakrabarti & Row (1971). Forecasting and control of rice diseases",
+      "url": "https://repository.ias.ac.in/77809",
+      "accessed": "2026-11-24",
+      "note": "Blast outbreaks follow night temperature ≤ 20–26 °C (especially ≤ 24 °C) with RH ≥ 90%."
+    },
+    {
+      "id": "uasb_blast_weather_2022",
+      "type": "journal",
+      "publisher": "University of Agricultural Sciences, Bangalore (2022, issue 2)",
+      "title": "Effect of weather factors on paddy blast severity (ZARS, V. C. Farm, kharif 2019-20)",
+      "url": "https://www.old.uasbangalore.edu.in/images/2022-2nd-Issue/18.pdf",
+      "accessed": "2026-11-24",
+      "note": "Karnataka: optimal minimum temperature 16.5–19.3 °C, morning RH 80.5–94%."
+    }
+  ]
+}

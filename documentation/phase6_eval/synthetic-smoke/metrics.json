@@ -1,0 +1,41 @@
+{
+  "run": "/tmp/unet_synth",
+  "split": "test",
+  "n_images": 45,
+  "img": 128,
+  "encoder": "scratch",
+  "iou": {
+    "background": 0.9982,
+    "leaf": 0.9977,
+    "lesion": 0.9903
+  },
+  "mean_iou": 0.9954,
+  "lesion_dice": 0.9951,
+  "severity_vs_labels": {
+    "n": 45,
+    "mae_pts": 5.12,
+    "median_pts": 1.32,
+    "within_5_pts": 0.867,
+    "band_agreement": 0.933,
+    "corr": 0.741
+  },
+  "severity_vs_true": {
+    "n": 45,
+    "mae_pts": 3.65,
+    "median_pts": 1.93,
+    "within_5_pts": 0.667,
+    "band_agreement": 0.889,
+    "corr": 0.962
+  },
+  "no_leaf_found": 0,
+  "targets": {
+    "lesion IoU >= 0.50": {
+      "value": 0.9903,
+      "pass": 1.0
+    },
+    "severity MAE <= 5 pts": {
+      "value": 3.65,
+      "pass": true
+    }
+  }
+}

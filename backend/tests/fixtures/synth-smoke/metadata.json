@@ -1,0 +1,89 @@
+{
+  "name": "synth-smoke",
+  "created_at": "2026-11-24T09:20:23+00:00",
+  "arch": "mnv3s",
+  "params": 951237,
+  "classes": [
+    "tomato_bacterial_spot",
+    "tomato_early_blight",
+    "tomato_late_blight",
+    "tomato_leaf_mold",
+    "tomato_yellow_leaf_curl",
+    "tomato_healthy",
+    "potato_early_blight",
+    "potato_late_blight",
+    "potato_healthy",
+    "rice_blast",
+    "rice_bacterial_leaf_blight",
+    "rice_brown_spot",
+    "rice_healthy",
+    "maize_common_rust",
+    "maize_gray_leaf_spot",
+    "maize_northern_leaf_blight",
+    "maize_healthy",
+    "chilli_anthracnose",
+    "chilli_bacterial_spot",
+    "chilli_leaf_curl",
+    "chilli_healthy"
+  ],
+  "class_map_hash": "66df80101da0ac2b",
+  "input": {
+    "height": 112,
+    "width": 112,
+    "channels": 3,
+    "dtype": "float32",
+    "range": [
+      0,
+      255
+    ],
+    "color": "RGB",
+    "resize": "centre-square crop, then bilinear resize",
+    "normalisation": "none outside the model (included in the network)",
+    "stored_short_side": 256
+  },
+  "output": "logits",
+  "temperature": 1.3633,
+  "confidence_threshold": 0.8,
+  "restrict_to_selected_crop": true,
+  "is_demo": true,
+  "metrics": {
+    "controlled_macro_f1": 0.9569678748692458,
+    "field_macro_f1": 0.9550059417706476,
+    "unsupported_rejected": 0.537712895377129,
+    "ece_val": 0.0376,
+    "targets": {
+      "NFR-1 controlled macro-F1 >= 0.90": {
+        "value": 0.9569678748692458,
+        "pass": true
+      },
+      "NFR-2 field macro-F1 (target 0.70)": {
+        "value": 0.9550059417706476,
+        "pass": true
+      },
+      "NFR-3 unsupported rejected >= 0.80": {
+        "value": 0.537712895377129,
+        "pass": false
+      },
+      "NFR-4 ECE <= 0.05": {
+        "value": 0.0376,
+        "pass": true
+      }
+    }
+  },
+  "training": {
+    "train_images": 834,
+    "val_images": 191,
+    "weights": "none",
+    "tf_version": "2.20.0",
+    "keras_version": "3.15.1"
+  },
+  "files": {
+    "model_fp16.tflite": "ccfa113799d86ea20d71a12103b0554a39c9961b21bc05b741bbbdee9bd199c4"
+  },
+  "tflite_parity": {
+    "max_abs_prob_diff": 0.001385807991027832,
+    "top1_agreement": 1.0
+  },
+  "notes": "SYNTHETIC smoke-test model for backend tests. Not a real disease model.",
+  "batch_pinned": true
+}

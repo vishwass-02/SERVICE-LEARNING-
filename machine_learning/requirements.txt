@@ -1,0 +1,8 @@
+# Colab already ships TensorFlow; locally install tensorflow (GPU) or tensorflow-cpu.
+tensorflow>=2.16
+numpy>=1.26
+pillow>=10.4
+scikit-learn>=1.4
+matplotlib>=3.8
+scipy>=1.11
+pytest>=8

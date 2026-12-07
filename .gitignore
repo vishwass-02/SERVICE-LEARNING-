@@ -1,0 +1,25 @@
+node_modules/
+dist/
+dist-api/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+backend/data/
+tests/e2e/shots/
+machine_learning/datasets/raw/
+machine_learning/exported_models/*.keras
+runs/
+
+# Phase 9 / mobile app build outputs
+frontend/dist-app/
+frontend/dist-artifact/
+*.jks
+*.keystore
+
+# Android build outputs / local deploy links
+frontend/android/app/build/
+frontend/android/build/
+frontend/android/.gradle/
+frontend/android/app/src/main/assets/public/
+.vercel/

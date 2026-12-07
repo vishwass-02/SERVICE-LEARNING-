@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "description": "Generic, PROVISIONAL severity bands for visible affected leaf area (%). Used only when a disease has no validated severity_bands of its own.",
+    "status": "provisional",
+    "warning": "These cut-offs are not validated for any specific disease. The app must label them as provisional. Replace per disease with published scales (e.g. standard area diagrams) after expert review.",
+    "last_reviewed": "2026-11-24"
+  },
+  "generic_bands": [
+    {"band": "low", "max_pct": 5},
+    {"band": "moderate", "max_pct": 25},
+    {"band": "high", "max_pct": 100}
+  ]
+}
