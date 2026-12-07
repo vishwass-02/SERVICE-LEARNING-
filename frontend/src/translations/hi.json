@@ -368,12 +368,5 @@
   "theme.terracotta": "टेराकोटा और रेत",
   "theme.indigo": "इंडिगो और धुंध",
   "theme.teal": "टील और मिट्टी",
-  "theme.forest": "वन हरा",
-  "phone.title": "अपने फ़ोन पर खोलें",
-  "phone.body": "फ़ोन के कैमरे से स्कैन करें। फ़ोन इसी कंप्यूटर वाले वाई-फ़ाई पर होना चाहिए।",
-  "phone.firewall": "नहीं खुल रहा? Windows Firewall में PowerShell को अनुमति दें (Private networks)।",
-  "phone.qr_alt": "{url} के लिए QR कोड",
-  "phone.body_any": "फ़ोन के कैमरे से स्कैन करें। किसी भी कनेक्शन पर चलता है: वाई-फ़ाई या मोबाइल डेटा।",
-  "phone.signin": "Claude में खुलता है: फ़ोन पर उसी खाते से साइन इन करें।",
-  "phone.lan_too": "केवल उसी वाई-फ़ाई पर: {url}"
+  "theme.forest": "वन हरा"
 }

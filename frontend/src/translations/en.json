@@ -367,12 +367,5 @@
   "theme.terracotta": "Terracotta & sand",
   "theme.indigo": "Indigo & mist",
   "theme.teal": "Teal & clay",
-  "theme.forest": "Forest green",
-  "phone.title": "Open on your phone",
-  "phone.body": "Scan with your phone's camera. The phone must be on the same Wi-Fi as this computer.",
-  "phone.firewall": "Not opening? Allow PowerShell in the Windows Firewall prompt (Private networks).",
-  "phone.qr_alt": "QR code for {url}",
-  "phone.body_any": "Scan with your phone's camera. Works on any connection: Wi-Fi or mobile data.",
-  "phone.signin": "Opens in Claude: sign in on your phone with the same account.",
-  "phone.lan_too": "Same Wi-Fi only: {url}"
+  "theme.forest": "Forest green"
 }

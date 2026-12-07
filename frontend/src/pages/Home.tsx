@@ -11,7 +11,6 @@ import { useOnSynced } from "@/hooks/useOnSynced";
 import { RemindersCard } from "@/components/Monitoring";
 import { VoiceNavButton } from "@/components/Voice";
 import TomatoArt from "@/components/TomatoArt";
-import PhoneLinkCard from "@/components/PhoneLink";
 import type { Scan } from "@/services/types";
 
 const LANGS: [Lang, string][] = [["kn", "ಕನ್ನಡ"], ["hi", "हिन्दी"], ["en", "English"]];
@@ -68,8 +67,6 @@ export default function Home() {
             <VoiceNavButton variant="hero" />
           </div>
         </section>
-
-        <PhoneLinkCard />
 
         {/* weather + risk */}
         <div className="grid grid-cols-2 gap-3">
