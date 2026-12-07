@@ -16,6 +16,9 @@ import "./index.css";
 import { applyTheme } from "./lib/theme";
 applyTheme();   // before first paint, so the app never flashes the wrong colours
 import "./lib/install";   // capture the install prompt as early as possible
+import { keepAppUpToDate } from "./lib/swUpdate";
+// Website build only (the claude.ai demo and the Android app have no service worker).
+if (!import.meta.env.VITE_ARTIFACT && !import.meta.env.VITE_NATIVE) keepAppUpToDate();
 
 // Ask the browser not to clear saved scans and records when the phone is low on space.
 void navigator.storage?.persist?.().catch(() => undefined);
