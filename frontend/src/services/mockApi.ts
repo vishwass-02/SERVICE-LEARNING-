@@ -8,6 +8,7 @@ import { diseases, diseasesForCrop, type CropId } from "@/lib/kb";
 import type { Alert, Api, HealthLog, Plant, PlantSummary, PredictInput, Reminder, RiskReport, Scan, SensorDevice, WeatherSnapshot } from "./types";
 import { assess, sprayWindows, type Hour } from "@/lib/risk";
 import { plantStatus } from "@/lib/health";
+import { checkLeaf } from "@/lib/leafcheck";
 
 const scansDb = createStore("ph-scans", "scans");
 const blobsDb = createStore("ph-pending", "blobs");     // pending images waiting for internet
@@ -26,26 +27,59 @@ async function all<T>(store: ReturnType<typeof createStore>): Promise<T[]> {
   return (await getMany(k, store)).filter(Boolean) as T[];
 }
 
-/** Deterministic pseudo-prediction from image bytes, so the same photo gives the same demo result. */
-async function fakeClassify(crop: CropId, image: Blob) {
+/** Hash of the image bytes, so the same photo always gives the same demo answer. */
+async function photoHash(image: Blob) {
   const buf = new Uint8Array(await image.arrayBuffer());
   let h = 2166136261;
   for (let i = 0; i < buf.length; i += 97) { h ^= buf[i]; h = Math.imul(h, 16777619) >>> 0; }
+  return h;
+}
+
+const r3 = (x: number) => Math.round(x * 1000) / 1000;
+
+/** Demo result from the photo's colours (see lib/leafcheck): no leaf -> not identified; clean leaf -> healthy;
+ *  spotted leaf -> one of the crop's diseases (which one is a demo pick, the colours can't tell diseases apart). */
+async function demoClassify(crop: CropId, image: Blob) {
+  const h = await photoHash(image);
+  const check = await checkLeaf(image);
   const classes = diseasesForCrop(crop);
-  const order = classes.map((d, i) => ({ d, k: (h >>> (i * 3)) % 1000 })).sort((a, b) => b.k - a.k);
-  const top = 0.42 + ((h % 53) / 100);                 // 0.42–0.94
-  const rest = 1 - top;
-  const preds = order.slice(0, 3).map((o, i) => ({ disease_id: o.d.id, p: i === 0 ? top : i === 1 ? rest * 0.7 : rest * 0.3 }));
-  return preds.map((p) => ({ ...p, p: Math.round(p.p * 1000) / 1000 }));
+  const healthy = classes.find((d) => d.id.endsWith("_healthy"));
+  const sick = classes.filter((d) => !d.id.endsWith("_healthy"));
+  const pick = (k: number) => sick[(h >>> k) % sick.length]?.id ?? classes[0].id;
+
+  if (check && !check.isLeaf) return { noLeaf: true, predictions: [], lesion: 0 };
+  const lesion = check?.lesionShare ?? 0;
+  let preds: { disease_id: string; p: number }[];
+  const clean = !!check && lesion < 0.05 && check.offShare < 0.06;
+  if (clean && healthy) {
+    const top = 0.97 - lesion * 3 - check!.offShare * 2 - (h % 5) / 100;   // ~0.75–0.97: cleaner leaf, surer answer
+    preds = [{ disease_id: healthy.id, p: top }, { disease_id: pick(0), p: (1 - top) * 0.7 }, { disease_id: pick(5), p: (1 - top) * 0.3 }];
+  } else if (!check || lesion < 0.08) {
+    // not clearly clean, not clearly spotted (or the photo couldn't be read) -> honest "not sure"
+    preds = [{ disease_id: pick(0), p: 0.45 }, { disease_id: healthy?.id ?? pick(3), p: 0.35 }, { disease_id: pick(5), p: 0.2 }];
+  } else {
+    const top = Math.min(0.9, 0.62 + lesion * 0.6 + (h % 5) / 100);
+    const second = sick.length > 1 ? pick(7) : healthy?.id ?? pick(7);
+    preds = [{ disease_id: pick(0), p: top }, { disease_id: second === pick(0) ? (healthy?.id ?? second) : second, p: (1 - top) * 0.7 },
+             { disease_id: healthy?.id ?? pick(9), p: (1 - top) * 0.3 }];
+  }
+  const seen = new Set<string>();
+  preds = preds.filter((p) => !seen.has(p.disease_id) && !!seen.add(p.disease_id));
+  return { noLeaf: false, predictions: preds.map((p) => ({ ...p, p: r3(p.p) })), lesion };
 }
 
 async function classifyInto(scan: Scan, image: Blob): Promise<Scan> {
   await sleep(900);                                     // simulate network + inference
-  const predictions = await fakeClassify(scan.crop_id, image);
+  const { noLeaf, predictions, lesion } = await demoClassify(scan.crop_id, image);
+  if (noLeaf) {
+    return { ...scan, predictions: [], status: "uncertain", top_disease_id: null, top_confidence: null,
+             model_version: DEMO_MODEL, reject_reason: "no_leaf", severity_pct: null, severity_band: null };
+  }
   const top = predictions[0];
   const uncertain = top.p < DEMO_THRESHOLD;
   const healthy = top.disease_id.endsWith("_healthy");
-  const sev = uncertain || healthy ? null : Math.round((2 + ((top.p * 1000) % 45)) * 10) / 10;
+  // severity = share of the leaf covered by spots (demo estimate)
+  const sev = uncertain || healthy ? null : Math.max(1, Math.min(90, Math.round(lesion * 1000) / 10));
   return {
     severity_pct: sev,
     severity_band: sev == null ? null : sev <= 5 ? "low" : sev <= 25 ? "moderate" : "high",
@@ -59,6 +93,7 @@ async function classifyInto(scan: Scan, image: Blob): Promise<Scan> {
     top_disease_id: uncertain ? null : top.disease_id,  // FR-11: no name presented when unsure
     top_confidence: top.p,
     model_version: DEMO_MODEL,
+    reject_reason: null,
   };
 }
 

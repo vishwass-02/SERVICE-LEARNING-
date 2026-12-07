@@ -25,6 +25,8 @@ export interface Scan {
   severity_model?: string | null;
   severity_is_demo?: boolean | null;
   overlay?: string | null;               // lesion overlay image URL
+  /** Why no answer was given: "no_leaf" = the photo doesn't show a plant leaf. */
+  reject_reason?: "no_leaf" | null;
   /** Answer from the on-device model while offline; replaced by the server's when the scan uploads. */
   device?: import("@/lib/ondevice").DeviceResult | null;
 }

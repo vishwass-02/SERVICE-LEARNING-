@@ -367,5 +367,8 @@
   "theme.terracotta": "Terracotta & sand",
   "theme.indigo": "Indigo & mist",
   "theme.teal": "Teal & clay",
-  "theme.forest": "Forest green"
+  "theme.forest": "Forest green",
+  "result.no_leaf_title": "No leaf found",
+  "result.no_leaf_body": "This photo doesn't seem to show a plant leaf, so we can't check it for disease.",
+  "result.no_leaf_tips": "Take a close photo of one leaf so it fills most of the frame, in daylight."
 }

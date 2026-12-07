@@ -24,6 +24,7 @@ export default function Result() {
   if (!scan) return <><PageHeader title={t("result.title")} back="/home" /><Page><Notice tone="danger">{t("notfound.title")}</Notice></Page></>;
 
   const status = scanStatus(scan);
+  const noLeaf = scan.reject_reason === "no_leaf";
   const disease = scan.top_disease_id ? getDisease(scan.top_disease_id) : undefined;
   const crop = getCrop(scan.crop_id);
   const given = feedback ?? scan.feedback;
@@ -62,9 +63,9 @@ export default function Result() {
 
         {status === "uncertain" && (
           <Card className="space-y-3">
-            <div className="flex items-center gap-2 text-info"><CircleHelp size={28} aria-hidden /><h2 className="text-xl font-bold">{t("result.uncertain_title")}</h2></div>
-            <p>{t("result.uncertain_body")}</p>
-            <p className="text-ink-soft">{t("result.uncertain_tips")}</p>
+            <div className="flex items-center gap-2 text-info"><CircleHelp size={28} aria-hidden /><h2 className="text-xl font-bold">{t(noLeaf ? "result.no_leaf_title" : "result.uncertain_title")}</h2></div>
+            <p>{t(noLeaf ? "result.no_leaf_body" : "result.uncertain_body")}</p>
+            <p className="text-ink-soft">{t(noLeaf ? "result.no_leaf_tips" : "result.uncertain_tips")}</p>
             <div className="grid gap-2 pt-1">
               <Link to={`/scan?crop=${scan.crop_id}`} className="btn-primary"><Camera size={20} aria-hidden />{t("result.scan_again")}</Link>
               <Link to={`/library?crop=${scan.crop_id}`} className="btn-secondary"><BookOpen size={20} aria-hidden />{t("result.open_library")}</Link>
